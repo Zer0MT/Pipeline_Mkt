@@ -1,0 +1,187 @@
+{
+  "brand_kit_hash": "b7ca5040221a",
+  "campañas": {
+    "bag-in-box": {
+      "generado_en": "2026-05-01T18:03:27.626298",
+      "campañas": [
+        {
+          "nombre": "FreírConPerfección",
+          "tipo": "carrusel",
+          "formato": "4:5",
+          "descripcion": "Rendimiento y temperatura perfectos",
+          "sistema_visual": {
+            "paleta_luz": "natural cálida",
+            "superficie": "rustic weathered wood",
+            "elemento_continuidad": "oleo dorado",
+            "tono_general": "cálido y familiar"
+          },
+          "slides": [
+            {
+              "rol": "hook",
+              "instruccion_kontext": "Keep the product in [IMAGE 1] exactly as shown, without any modifications. The Bag-in-Box rests on a rustic wooden table, a hand opens the silver dosing tap and golden oil flows into an empty cast iron pan before cooking starts, fine amber oil droplets suspended in warm backlight, thin steam-like heat shimmer rising from the dry pan. Shot on 85mm f/1.4, soft north window light lateral-left, talavera tile wall in cobalt blue and terracotta behind, warm golden bokeh from familia kitchen. Vertical portrait 4:5, leave top 250px and bottom 250px clear.",
+              "copy_overlay": "**Dorado**"
+            },
+            {
+              "rol": "beneficio",
+              "(instruccion_kontext)": "...sartén con aceite dorado y vapor...",
+              "copy_overlay": "**Crujiente**",
+              "instruccion_kontext": "Keep the product in [IMAGE 1] exactly as shown, without any modifications. Use 85mm f/1.4 lens with natural warm daylight from lateral kitchen window, soft bounce off talavera tile wall. Set on cobalt blue and terracotta talavera tile counter with subtle steam rising from oil surface. Highlight golden-hour warmth at noon in rustic Mexican Sunday kitchen scene with embroidered tablecloth in background. Vertical portrait 4:5, leave top 250px and bottom 250px clear."
+            }
+          ],
+          "copy": {
+            "hook": "¿Sabes a cuánto debe estar tu aceite?",
+            "cuerpo": "A 230°C sella sin quemar. Menos grasa adentro, más crujiente afuera.\nAgua y aceite no se mezclan. Oleín no arruina la fritura.",
+            "cta": "Guarda este dato para freír mejor",
+            "hashtags": [
+              "#aceiteoleín",
+              "#freídoprofundo",
+              "#comidafrita",
+              "#recetasmexicanas",
+              "#aceite",
+              "#oleín"
+            ]
+          }
+        },
+        {
+          "nombre": "PlatoTerminado",
+          "tipo": "carrusel",
+          "formato": "4:5",
+          "descripcion": "Resultados visuales que detienen el scroll",
+          "sistema_visual": {
+            "paleta_luz": "natural cálida",
+            "superficie": "talavera tile",
+            "elemento_continuidad": "oleo dorado",
+            "tono_general": "cálido y familiar"
+          },
+          "slides": [
+            {
+              "rol": "hook",
+              "instruccion_kontext": "Keep the product in [IMAGE 1] exactly as shown, without any modifications. Hero shot del resultado final en plato de barro u ollas tradicionales, vapor visible, salsa y acompañamientos reales al lado. Shot on 50mm f/1.8, soft natural light, warm golden bokeh from familia kitchen. Vertical portrait 4:5, leave top 250px and bottom 250px clear.",
+              "copy_overlay": "**Dorado**"
+            },
+            {
+              "rol": "resultado",
+              "instruccion_kontext": "Keep the product in [IMAGE 1] exactly as shown, without any modifications. Use 85mm f/1.4 lens to capture natural warm daylight from a south-facing kitchen window at noon, with soft golden-hour glow bouncing off a cobalt blue talavera tile backsplash. Frame against a weathered mahogany table showing natural grain and warm patina aged by decades of family use. Include subtle surface reflections from a single oil droplet glistening on the dispensing tap, with a faint heatwave distortion rising from the ceramic stove below. Avoid symmetry — let the product diagonally intersect the frame toward a sizzling cast-iron skillet (already positioned but empty, awaiting oil addition). Vertical portrait 4:5, leave top 250px and bottom 250px clear.",
+              "copy_overlay": "**Delicioso**"
+            }
+          ],
+          "copy": {
+            "hook": "Crujiente sin esfuerzo",
+            "cuerpo": "No importa lo que frías: acepta tacos, empanadas o fritangas.\nAguenta sin quemarse, sin perder el sabor.",
+            "cta": "Prueba con tu próxima receta",
+            "hashtags": [
+              "#aceiteoleín",
+              "#comidamexicana",
+              "#recetasmexicanas",
+              "#comidafrita",
+              "#oleín",
+              "#sabormexicano"
+            ]
+          }
+        },
+        {
+          "nombre": "ReelFreír",
+          "tipo": "reel",
+          "formato": "9:16",
+          "descripcion": "Movimiento cinematográfico de 4-5s",
+          "sistema_visual": {
+            "paleta_luz": "natural cálida",
+            "superficie": "rustic weathered wood",
+            "elemento_continuidad": "oleo dorado",
+            "tono_general": "cálido y familiar"
+          },
+          "slides": [
+            {
+              "rol": "hook",
+              "instruccion_kontext": "Keep the product in [IMAGE 1] exactly as shown, without any modifications. La mano abre el grifo dosificador y el aceite dorado fluye hacia la sartén vacía, con vapor y pequeño splatter de aceite visible. Shot on 85mm f/1.4, soft north window light lateral-left, talavera tile wall in cobalt blue and terracotta behind, warm golden bokeh from familia kitchen. Vertical portrait 9:16, leave top 250px and bottom 250px clear.",
+              "copy_overlay": "**Dorado**",
+              "prompt_animacion": "Movimiento de la mano abriendo el grifo dosificador, con aceite dorado fluyendo hacia la sartén vacía, y luego la sartén se mueve hacia la estufa con un efecto de desenfoque cinematográfico."
+            }
+          ],
+          "copy": {
+            "hook": "Freír sin humo, sin arrepentimientos",
+            "cuerpo": "La fritura que no te pide disculpas.\nAgua y aceite no se mezclan. Oleín no arruina la fritura.",
+            "cta": "Etiqueta a quien necesita un aceite que aguante",
+            "hashtags": [
+              "#aceiteoleín",
+              "#freídoprofundo",
+              "#oleín",
+              "#comidafrita",
+              "#comidamexicana",
+              "#aceite"
+            ],
+            "prompt_animacion": "Cámara lenta: aceite en una sartén, burbujas suaves, alimento dorado. Movimiento de zoom suave desde la sartén a la comida."
+          }
+        },
+        {
+          "nombre": "PostUnico",
+          "tipo": "post_unico",
+          "formato": "4:5",
+          "descripcion": "Acción narrativa de uso real del producto",
+          "sistema_visual": {
+            "paleta_luz": "natural cálida",
+            "superficie": "talavera tile",
+            "elemento_continuidad": "oleo dorado",
+            "tono_general": "cálido y familiar"
+          },
+          "slides": [
+            {
+              "rol": "narrativa",
+              "instruccion_kontext": "Keep the product in [IMAGE 1] exactly as shown, without any modifications. La mano abre el grifo dosificador y el aceite dorado fluye hacia la sartén vacía, con vapor y pequeño splatter de aceite visible. Shot on 85mm f/1.4, soft north window light lateral-left, talavera tile wall in cobalt blue and terracotta behind, warm golden bokeh from familia kitchen. Vertical portrait 4:5, leave top 250px and bottom 250px clear.",
+              "copy_overlay": "**Dorado**",
+              "canva_design": {
+                "estilo": "expressive-typography",
+                "instrucciones": "headline grande bold + sub pequeño + badges.",
+                "layout": [
+                  {
+                    "zona": "superior",
+                    "texto": "Freír con perfección"
+                  },
+                  {
+                    "zona": "centro",
+                    "lineas": [
+                      {
+                        "texto": "VERBO",
+                        "tamaño": "display",
+                        "peso": "black"
+                      }
+                    ]
+                  },
+                  {
+                    "zona": "badge_circular",
+                    "texto": "230°C"
+                  }
+                ],
+                "tipografia": {
+                  "headline": "Anton o Impact"
+                },
+                "colores": {
+                  "primario": "#FFC107",
+                  "acento": "#8BC34A",
+                  "texto": "#FFFFFF"
+                }
+              }
+            }
+          ],
+          "copy": {
+            "hook": "La fritura que no te pide disculpas",
+            "cuerpo": "No hay que limpiar después de freír con Oleín.\nA 230°C, el resultado es crujiente y limpio.\nAgua y aceite no se mezclan. La fritura es una ciencia.",
+            "cta": "Pide Oleín para tu próxima fritanga",
+            "hashtags": [
+              "#aceiteoleín",
+              "#freídoprofundo",
+              "#comidafrita",
+              "#oleín",
+              "#comidatradicional",
+              "#aceite"
+            ],
+            "canva_design": {
+              "layout": "Imagen de aceite en sartén con texto overlay tipo 'tipografía serifa limpia'",
+              "color_scheme": "Fondo blanco, texto negro, destaque en rojo"
+            }
+          }
+        }
+      ]
+    }
+  }
+}

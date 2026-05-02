@@ -1,0 +1,70 @@
+# Mapeo de tipos de tarea a modelos fal.ai con sus endpoints y parámetros base
+imagen:
+  flux-pro-ultra:
+    endpoint: "fal-ai/flux-pro/v1.1-ultra"
+    soporta_imagen_referencia: false
+    coste_aprox_usd: 0.06
+  flux-kontext:
+    endpoint: "fal-ai/flux-pro/kontext"
+    soporta_imagen_referencia: true
+    coste_aprox_usd: 0.04
+  flux-kontext-max:
+    endpoint: "fal-ai/flux-pro/kontext/max"
+    soporta_imagen_referencia: true
+    coste_aprox_usd: 0.08
+    descripcion: "Mayor adherencia al prompt y preservación de producto — usar para slides hero/hook"
+  flux-kontext-multi:
+    endpoint: "fal-ai/flux-pro/kontext/multi"
+    soporta_imagen_referencia: true
+    soporta_multiples_referencias: true
+    coste_aprox_usd: 0.06
+  seedream:
+    endpoint: "fal-ai/seedream-4"
+    soporta_imagen_referencia: true
+    coste_aprox_usd: 0.03
+  flux-dev:
+    endpoint: "fal-ai/flux/dev"
+    soporta_imagen_referencia: false
+    soporta_lora: true
+    coste_aprox_usd: 0.025
+  recraft-v3:
+    endpoint: "fal-ai/recraft-v3"
+    soporta_imagen_referencia: false
+    coste_aprox_usd: 0.04
+
+video:
+  kling-pro:
+    endpoint: "fal-ai/kling-video/v2.5/pro/image-to-video"
+    requiere_imagen_base: true
+    duracion_max: 10
+    coste_aprox_usd: 0.35
+
+upscaling:
+  clarity:
+    endpoint: "fal-ai/clarity-upscaler"
+    coste_aprox_usd: 0.05
+
+entrenamiento_lora:
+  flux-lora:
+    endpoint: "fal-ai/flux-lora-fast-training"
+    imagenes_min: 10
+    imagenes_recomendadas: 20
+    coste_aprox_usd: 3.0
+
+# Presets de movimiento de cámara para generación de vídeo
+presets_camara:
+  slow-rotation:
+    descripcion: "Rotación suave 90 grados sobre el eje vertical"
+    prompt_motion: "slow smooth 90-degree clockwise rotation on vertical axis, product spinning gracefully"
+  slow-dolly-in:
+    descripcion: "Acercamiento suave de cámara hacia el producto"
+    prompt_motion: "slow cinematic dolly in movement, camera gradually moving closer to the subject"
+  subtle-parallax:
+    descripcion: "Movimiento parallax sutil con deriva horizontal"
+    prompt_motion: "subtle parallax motion, gentle horizontal camera drift revealing depth"
+  tilt-up:
+    descripcion: "Tilt hacia arriba revelando el producto de abajo a arriba"
+    prompt_motion: "slow tilt up camera movement, revealing the product from bottom to top"
+  zoom-out:
+    descripcion: "Alejamiento suave revelando el contexto"
+    prompt_motion: "slow gentle zoom out, revealing the surrounding environment gradually"

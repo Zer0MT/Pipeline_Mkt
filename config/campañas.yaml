@@ -1,0 +1,453 @@
+# Biblioteca base de campañas por tipo de producto
+# Usada como fallback cuando Groq no está disponible.
+# {{desc_visual}} se reemplaza con producto.descripcion_visual en tiempo de ejecución.
+
+campañas_base:
+
+  aceite-liquido-freido:
+    - nombre: por-que-rinde-mas
+      tipo: carrusel
+      formato: "4:5"
+      descripcion: "Campaña de rendimiento técnico y economía del aceite"
+      sistema_visual:
+        paleta_luz: "natural warm daylight from lateral kitchen window, golden noon warmth, soft bounce off cream-painted wall"
+        superficie: "rustic weathered wood table with warm patina OR colorful talavera tile counter in cobalt blue and terracotta"
+        elemento_continuidad: "Oleín golden oil pouring from dosificador into cast iron pan"
+        tono_general: "cálido, vibrante y auténtico — cocina de abuela mexicana un domingo"
+      slides:
+        - rol: hook
+          instruccion_kontext: >
+            Keep the product in [IMAGE 1] exactly as shown, without any modifications.
+            A clay plate in the foreground holds perfectly golden tacos dorados with lettuce, crema and red salsa —
+            steam rising gently from the crispy surface, a wedge of lime beside them. The product rests naturally
+            out of focus in the background on the rustic wood table, partially visible as a contextual detail.
+            Colorful talavera tile wall in cobalt blue and terracotta behind the scene. Shot on 85mm f/1.4,
+            natural noon window light from the left, soft bounce off cream-painted wall, 45° angle at table height.
+            Authentic Mexican home kitchen, Saveur Magazine editorial style.
+            Vertical portrait 4:5, leave top 250px and bottom 250px clear.
+          copy_overlay: "Así deben quedar"
+        - rol: detalle-macro
+          instruccion_kontext: >
+            Keep the product in [IMAGE 1] exactly as shown, without any modifications.
+            Close-up overhead macro of golden oil streaming gracefully from the dosificador tap into a pan below,
+            oil droplets suspended midair catching warm lateral window light, talavera tile surface visible at edges,
+            cilantro sprig beside the pan, fresh tortillas on a woven palm basket softly out of focus in background.
+            Shot on 100mm macro f/2.8, natural north window light diffused through linen curtain, overhead angle
+            slightly tilted, Mexican mercado aesthetic. Vertical portrait 4:5, leave top 250px and bottom 250px clear.
+          copy_overlay: "Punto de humo: 230°C"
+        - rol: contexto-uso
+          instruccion_kontext: >
+            Keep the product in [IMAGE 1] exactly as shown, without any modifications.
+            Product upright beside a cast iron pan with perfectly golden carnitas, steam rising, grandmother's hands
+            visible in the frame adjusting the pan, colorful talavera tile backsplash, strings of dried chiles hanging
+            from the ceiling out of focus. Natural noon window light from the left creating warm golden tones.
+            Shot on 50mm f/2.8, eye level at counter height, authentic Mexican home kitchen background with warm bokeh.
+            Vertical portrait 4:5, leave top 250px and bottom 250px clear.
+          copy_overlay: "Frituras crujientes, sin sabores extraños"
+        - rol: beneficio
+          instruccion_kontext: >
+            Keep the product in [IMAGE 1] exactly as shown, without any modifications.
+            Hero shot on a rustic wood table with perfectly golden tostadas and churros arranged naturally around it,
+            terracotta bowl with salsa on the side, warm afternoon window light from upper-left casting long soft
+            shadows, Mexican textile in warm tones beneath the scene. Shot on 85mm f/2, three-quarter angle at
+            table height, family kitchen background with pots and herbs softly blurred, Bon Appétit editorial feel.
+            Vertical portrait 4:5, leave top 250px and bottom 250px clear.
+          copy_overlay: "Misma cantidad. Más comida."
+        - rol: cta
+          instruccion_kontext: >
+            Keep the product in [IMAGE 1] exactly as shown, without any modifications.
+            Elevated product on a talavera tile pedestal, golden oil spilling slightly from the tap creating a glossy
+            pool below, warm afternoon sidelight from a kitchen window on the left, dried chiles and fresh herbs
+            arranged in the foreground out of focus, traditional clay pot visible in the background.
+            Shot on 85mm f/1.8, low angle at counter height, warm amber and terracotta palette.
+            Vertical portrait 4:5, leave top 250px and bottom 250px clear.
+          copy_overlay: "Pedilo en tiendas seleccionadas"
+      copy:
+        hook: "El secreto de que queden crujientes no es la receta — es el aceite."
+        cuerpo: "Queda dorado, no grasoso. Misma cantidad, más tandas de fritura.\nOleín aguanta 230°C sin humear ni degradarse."
+        cta: "Guardalo para el domingo de carnitas. Link en bio."
+        hashtags: ["#aceiteolein", "#cocinamexicana", "#tacosdorados", "#tipsdecocina", "#comidamexicana", "#gastronomiamx"]
+
+    - nombre: vertido-perfecto
+      tipo: reel
+      formato: "9:16"
+      descripcion: "Reel mostrando el vertido del aceite en acción con movimiento auténtico"
+      sistema_visual:
+        paleta_luz: "warm noon kitchen window light from lateral, golden warm tones"
+        superficie: "cast iron pan on rustic wood table, talavera tile background"
+        elemento_continuidad: "golden oil stream from Oleín dosificador"
+        tono_general: "auténtico, vibrante — cocina mexicana en acción"
+      slides:
+        - rol: hero
+          instruccion_kontext: >
+            Keep the product in [IMAGE 1] exactly as shown, without any modifications.
+            Macro cinematic shot: a hand opens the silver dosing tap and a thick stream of clear golden oil flows
+            downward from the product into an empty cast iron pan sitting on the rustic wood table before cooking starts,
+            fine amber oil droplets suspended in warm backlight, thin heat shimmer rising from the dry pan surface.
+            Rustic kitchen window light from the left, colorful talavera tile wall visible in background.
+            Shot on 85mm f/1.4, low angle at pan level, warm amber and terracotta tones.
+            Vertical 9:16, leave top 250px and bottom 250px clear.
+          copy_overlay: "Así empieza lo bueno."
+      prompt_animacion: >
+        The dosificador tap opens slowly; thick golden oil flows downward in a steady smooth stream into the empty
+        cold cast iron pan, oil spreads gracefully across the surface catching warm window light, amber and golden
+        reflections ripple outward. 4-5 seconds, slow cinematic movement, slight rack focus from the stream tip
+        to the oil spreading on the pan surface.
+      copy:
+        hook: "Así fríen las que saben. Oleín aguanta lo que le eches."
+        cuerpo: "Aceite que no humea, no se degrada, no arruina el sabor.\n230°C estable. Rinde de verdad."
+        cta: "Guardalo para el viernes de freidora. Link en bio."
+        hashtags: ["#aceiteolein", "#cocinamexicana", "#freírperfecto", "#tipsdecocina", "#gastronomiamx", "#kitchenreels"]
+
+    - nombre: ciencia-del-freido
+      tipo: carrusel
+      formato: "4:5"
+      descripcion: "Campaña educativa sobre temperatura y técnica de fritura"
+      sistema_visual:
+        paleta_luz: "warm lateral window light mid-morning, soft shadows on weathered wood"
+        superficie: "aged wood kitchen table, talavera tile accents visible in background"
+        elemento_continuidad: "cast iron pan with perfectly golden food, thermometer or temperature cue"
+        tono_general: "educativo pero cálido — tía que sabe cocinar explicando el secreto"
+      slides:
+        - rol: hook
+          instruccion_kontext: >
+            Keep the product in [IMAGE 1] exactly as shown, without any modifications.
+            Product upright on a rustic wood table beside a traditional clay thermometer and a cast iron pan
+            with golden chicharrón just fried, natural morning window light from the left, colorful talavera
+            tile backsplash, steam rising from the pan. Shot on 50mm f/2.8, eye level at table height,
+            45° angle showing both product and pan, warm amber and terracotta palette, Saveur Magazine aesthetic.
+            Vertical portrait 4:5, leave top 250px and bottom 250px clear.
+          copy_overlay: "La temperatura importa"
+        - rol: educativo
+          instruccion_kontext: >
+            Keep the product in [IMAGE 1] exactly as shown, without any modifications.
+            Split scene: product on the left, and on the right a close-up of perfectly golden crujiente tostada
+            showing crispy texture in macro, natural noon window light from above, talavera ceramic plate beneath
+            the food, fresh cilantro garnish, warm wood table surface. Shot on 85mm f/2, three-quarter overhead
+            angle, warm terracotta and amber tones throughout. Authentic Mexican home cooking feel.
+            Vertical portrait 4:5, leave top 250px and bottom 250px clear.
+          copy_overlay: "Crujiente. Sin sabor quemado."
+        - rol: tecnico
+          instruccion_kontext: >
+            Keep the product in [IMAGE 1] exactly as shown, without any modifications.
+            Product hero shot on colorful talavera tile counter, warm afternoon lateral window light from the right
+            creating a soft golden rim on the packaging, dried red chile strings hanging in blurred background,
+            a clay bowl with coarse salt as accent prop, steam haze in the mid-ground.
+            Shot on 85mm f/1.8, low angle slightly upward looking at the product, authentic taquería kitchen atmosphere.
+            Vertical portrait 4:5, leave top 250px and bottom 250px clear.
+          copy_overlay: "Tecnología de aceite premium"
+        - rol: cta
+          instruccion_kontext: >
+            Keep the product in [IMAGE 1] exactly as shown, without any modifications.
+            Bold hero shot on a rustic wood surface with a just-fried plate of golden papas fritas arranged
+            around the product, grandmother's hand reaching in from the side, warm kitchen window backlight
+            from upper-right creating golden rim light, talavera tile visible at the edge of frame.
+            Shot on 50mm f/2, eye level at table height, warm amber and cream tones.
+            Vertical portrait 4:5, leave top 250px and bottom 250px clear.
+          copy_overlay: "Probá la diferencia"
+      copy:
+        hook: "¿Por qué el tuyo queda crujiente y el de todos los demás no?"
+        cuerpo: "No es el tiempo. No es la receta. Es la temperatura.\nA 230°C el aceite sella: menos grasa adentro, más crujiente afuera."
+        cta: "Etiquetá a quien cocina en casa. Oleín en bio."
+        hashtags: ["#tipsdecocina", "#cocinamexicana", "#aceiteolein", "#crujiente", "#secretodecocina", "#gastronomiamx"]
+
+    - nombre: oleín-post-unico
+      tipo: post_unico
+      formato: "4:5"
+      descripcion: "Post único de producto con énfasis en acción de cocina familiar auténtica"
+      sistema_visual:
+        paleta_luz: "warm noon window light lateral from the left, golden tones, soft fill from cream walls"
+        superficie: "rustic weathered wood table, talavera tile counter"
+        elemento_continuidad: "Oleín dosificador in action, cast iron pan, golden food"
+        tono_general: "cálido y auténtico — familia mexicana en domingo"
+      slides:
+        - rol: hero
+          instruccion_kontext: >
+            Keep the product in [IMAGE 1] exactly as shown, without any modifications.
+            Product elevated on a colorful talavera tile pedestal above a cast iron pan with sizzling golden
+            potatoes, a hand reaches in to open the silver dosing tap, golden oil streams down into the pan,
+            micro-droplets suspended in warm window backlight, thin steam rising. Grandmother's kitchen in
+            background: clay pots on a wooden shelf, dried chile strings, fresh herbs in a terracotta jar.
+            Shot on 85mm f/1.4, lateral window light from the left at 45°, low angle at counter height,
+            Bon Appétit México editorial food photography style. Rich terracotta, amber and cream palette.
+            Vertical portrait 4:5, leave top 250px and bottom 250px clear.
+          copy_overlay: "FRÍE MEJOR"
+      canva_design:
+        estilo: "expressive-typography"
+        instrucciones: |
+          Tipografía expresiva con jerarquía visual fuerte: tamaños muy variados, múltiples pesos.
+          Brush strokes de color detrás del texto (o rectángulos con bordes redondeados + opacidad 80% como fallback).
+          Badge circular con claim técnico. Badge de categoría en esquina inferior.
+          Paleta Oleín: terracota dominante, dorado como acento, blanco para texto principal.
+        layout:
+          - zona: "superior"
+            tipo: "texto_gancho"
+            texto: "Así deben quedar siempre"
+            fondo: "brush_stroke"
+            color_fondo: "#C4663D"
+            color_texto: "#FFFFFF"
+            opacidad_fondo: 0.85
+          - zona: "centro"
+            tipo: "headline_jerarquico"
+            lineas:
+              - texto: "FRÍE"
+                tamaño: "display"
+                peso: "black"
+                color: "#FFFFFF"
+                fondo: "brush_stroke"
+                color_fondo: "#C4663D"
+              - texto: "MEJOR"
+                tamaño: "display"
+                peso: "black"
+                color: "#E8B84B"
+                fondo: "brush_stroke"
+                color_fondo: "#C4663D"
+              - texto: "siempre"
+                tamaño: "h2"
+                peso: "italic"
+                color: "#F5E6C8"
+            opacidad_fondo: 0.82
+          - zona: "sub_headline"
+            tipo: "texto_pequeno"
+            texto: "Punto de humo: 230°C"
+            color: "#FFFFFF"
+          - zona: "badge_derecha"
+            tipo: "badge_circular"
+            texto: "Rinde\n40% más"
+            color_fondo: "#E8B84B"
+            color_texto: "#0A0A0A"
+            icono: "✦"
+            borde: "#FFFFFF"
+          - zona: "badge_inferior_izquierdo"
+            tipo: "badge_categoria"
+            texto: "🍳 Alto rendimiento"
+            color_fondo: "#C4663D"
+            color_texto: "#F5E6C8"
+            borde: "#E8B84B"
+        tipografia:
+          headline: "Anton"
+          alternativas: "Impact, Bebas Neue"
+          subtextos: "Inter, sans-serif regular"
+        colores:
+          primario: "#C4663D"
+          dorado: "#E8B84B"
+          crema: "#F5E6C8"
+          blanco: "#FFFFFF"
+      copy:
+        hook: "Así deben quedar. Dorado, crujiente, sin saber a aceite quemado."
+        cuerpo: "El aceite que aguanta la temperatura sin humear ni degradarse.\nOleín — 230°C. Rinde de verdad."
+        cta: "Guardalo para el viernes de freidora. Link en bio."
+        hashtags: ["#aceiteolein", "#cocinamexicana", "#tacosdorados", "#gastronomiamx", "#trucodefritura", "#comidamexicana"]
+
+    - nombre: accion-en-cocina
+      tipo: post_unico
+      formato: "4:5"
+      descripcion: "Post único narrativo — vertido de aceite en sartén vacía antes de cocinar, tipografía expresiva Oleín"
+      sistema_visual:
+        paleta_luz: "warm noon window light from the left, natural window fill, golden amber tones"
+        superficie: "rustic wood table with talavera tile counter, cast iron pan before cooking"
+        elemento_continuidad: "golden oil stream from Oleín dosificador into empty cold pan"
+        tono_general: "auténtico y cinematográfico — cocina mexicana antes de la acción"
+      slides:
+        - rol: hero
+          instruccion_kontext: >
+            Keep the product in [IMAGE 1] exactly as shown — preserve the black matte Bag-in-Box shape,
+            gold insignia plate, gold script logo, white bold text, and silver dosing tap without any alterations.
+            The Bag-in-Box rests upright on the rustic wood table beside an empty cold cast iron pan.
+            A hand reaches in from the right to open the silver dosing tap at the front-bottom of the box,
+            a thick thread of clear golden oil flows steadily downward from the tap into the empty pan,
+            fine amber oil droplets suspended in warm window backlight creating golden halos,
+            thin heat shimmer rising from the dry cold pan surface. Colorful talavera tile wall visible in background.
+            Shot on 85mm f/1.4, natural noon window light from the left, natural window fill from behind,
+            authentic Mexican home kitchen background with warm golden bokeh.
+            Bon Appétit editorial food photography style, rich warm amber and terracotta palette.
+            Vertical portrait 4:5, leave top 250px and bottom 250px clear.
+          copy_overlay: "ASÍ EMPIEZA"
+      canva_design:
+        estilo: "expressive-typography"
+        instrucciones: |
+          Tipografía expresiva con jerarquía visual fuerte: tamaños muy variados, múltiples pesos.
+          Brush strokes de color detrás del texto (o rectángulos con bordes redondeados + opacidad 80% como fallback).
+          Badge circular con claim técnico. Badge de categoría en esquina inferior.
+          Paleta Oleín: terracota y dorado dominantes, negro profundo como sombra, blanco para texto principal.
+        layout:
+          - zona: "superior"
+            tipo: "texto_gancho"
+            texto: "Así fríen las que saben"
+            fondo: "brush_stroke"
+            color_fondo: "#C4663D"
+            color_texto: "#FFFFFF"
+            opacidad_fondo: 0.85
+          - zona: "centro"
+            tipo: "headline_jerarquico"
+            lineas:
+              - texto: "ASÍ"
+                tamaño: "display"
+                peso: "black"
+                color: "#FFFFFF"
+                fondo: "brush_stroke"
+                color_fondo: "#0A0A0A"
+              - texto: "EMPIEZA"
+                tamaño: "display"
+                peso: "black"
+                color: "#E8B84B"
+                fondo: "brush_stroke"
+                color_fondo: "#0A0A0A"
+              - texto: "lo bueno"
+                tamaño: "h2"
+                peso: "italic"
+                color: "#F5E6C8"
+            opacidad_fondo: 0.82
+          - zona: "sub_headline"
+            tipo: "texto_pequeno"
+            texto: "230°C estable · sin humear · sin degradarse"
+            color: "#FFFFFF"
+          - zona: "badge_derecha"
+            tipo: "badge_circular"
+            texto: "Rinde\n40% más"
+            color_fondo: "#E8B84B"
+            color_texto: "#0A0A0A"
+            icono: "✦"
+            borde: "#FFFFFF"
+          - zona: "badge_inferior_izquierdo"
+            tipo: "badge_categoria"
+            texto: "🍳 Alto rendimiento"
+            color_fondo: "#0A0A0A"
+            color_texto: "#E8B84B"
+            borde: "#E8B84B"
+        tipografia:
+          headline: "Anton"
+          alternativas: "Impact, Bebas Neue"
+          subtextos: "Inter, sans-serif regular"
+        colores:
+          primario: "#0A0A0A"
+          dorado: "#E8B84B"
+          terracota: "#C4663D"
+          blanco: "#FFFFFF"
+      copy:
+        hook: "Las que saben, saben. Todo empieza con el aceite correcto."
+        cuerpo: "No quema. No humea. No arruina el sabor.\nOleín — 230°C estable. Crujiente garantizado."
+        cta: "Guárdalo para el viernes de freidora. Link en bio."
+        hashtags: ["#aceiteolein", "#cocinamexicana", "#secretodecocina", "#comidamexicana", "#gastronomiamx", "#lasquesaben"]
+
+  serum-facial-liquido:
+    - nombre: vitamina-c-explicada
+      tipo: carrusel
+      formato: "4:5"
+      descripcion: "Campaña educativa sobre los beneficios del serum de vitamina C"
+      sistema_visual:
+        paleta_luz: "soft diffused morning window light from the north, warm neutral tones"
+        superficie: "marble travertine or light oak surface with eucalyptus sprig"
+        elemento_continuidad: "serum dropper with visible serum drop"
+        tono_general: "minimal, luminoso y editorial — Kinfolk aesthetic"
+      slides:
+        - rol: hook
+          instruccion_kontext: "Keep the product in [IMAGE 1] exactly as shown, without any modifications. Place it on a marble travertine surface with soft natural morning light coming from the side, small sprig of eucalyptus beside it, clean negative space above, warm neutral tones. Shot on 85mm f/2, eye level at surface height, Kinfolk magazine aesthetic. Vertical portrait 4:5, leave top 250px and bottom 250px clear."
+          copy_overlay: "Vitamina C al 15%"
+        - rol: ingrediente
+          instruccion_kontext: "Keep the product in [IMAGE 1] exactly as shown, without any modifications. Lifestyle flat surface — product beside a sliced orange and vitamin C crystals on a linen cloth, soft diffused natural light, warm neutral tones, editorial minimalist style. Shot on 50mm f/2.8, overhead angle, Kinfolk aesthetic. Vertical portrait 4:5, leave top 250px and bottom 250px clear."
+          copy_overlay: "Estabilizada. Sin irritación."
+        - rol: resultado
+          instruccion_kontext: "Keep the product in [IMAGE 1] exactly as shown, without any modifications. Clean beauty editorial — product on a light oak wood surface next to a small ceramic dish, morning window light creating soft shadows, Kinfolk magazine aesthetic, warm neutral tones, three-quarter angle. Vertical portrait 4:5, leave top 250px and bottom 250px clear."
+          copy_overlay: "Luminosidad en 4 semanas"
+        - rol: rutina
+          instruccion_kontext: "Keep the product in [IMAGE 1] exactly as shown, without any modifications. Bathroom counter scene — product beside a ceramic soap dish and folded linen towel, soft diffused light, scandinavian minimal bathroom aesthetic, muted warm tones, eye level angle. Vertical portrait 4:5, leave top 250px and bottom 250px clear."
+          copy_overlay: "Mañana y noche"
+        - rol: cta
+          instruccion_kontext: "Keep the product in [IMAGE 1] exactly as shown, without any modifications. Hero beauty shot — product centered on travertine marble surface, soft diffused morning light from the left, small eucalyptus branch as accent, generous negative space for text overlay. Shot on 85mm f/2, eye level. Vertical portrait 4:5, leave top 250px and bottom 250px clear."
+          copy_overlay: "Empezá tu rutina"
+      copy:
+        hook: "Vitamina C estabilizada al 15%. Luminosidad sin irritación."
+        cuerpo: "No todas las vitaminas C son iguales.\nLa fórmula importa. La concentración importa.\nLa tuya está lista."
+        cta: "Serum Aurora Vitamina C. Link en bio."
+        hashtags: ["#vitaminacskincare", "#serumvitaminac", "#auroraskincare", "#skincarerutin", "#pielluminosa", "#skincareargentina", "#cosmeticanatural"]
+
+    - nombre: ritual-de-mañana
+      tipo: reel
+      formato: "9:16"
+      descripcion: "Reel mostrando la aplicación del serum en rutina de mañana"
+      sistema_visual:
+        paleta_luz: "soft morning window light, warm neutral glow"
+        superficie: "marble bathroom surface with natural textures"
+        elemento_continuidad: "serum dropper releasing one drop"
+        tono_general: "íntimo y contemplativo — Kinfolk aesthetic"
+      slides:
+        - rol: hero
+          instruccion_kontext: "Keep the product in [IMAGE 1] exactly as shown, without any modifications. Soft morning light scene — product resting on a marble bathroom surface with natural window light, the dropper slightly extended, dewdrops on the glass catching the light. Kinfolk aesthetic, warm neutral tones. Shot on 85mm f/2, eye level at surface height. Vertical 9:16, leave top 250px and bottom 250px clear."
+          copy_overlay: "Tu mañana empieza aquí."
+      prompt_animacion: "Slow gentle zoom in toward the product, soft morning light shifts slightly, a single drop of serum forms at the dropper tip and falls in slow motion. 4-5 seconds, contemplative pace, warm diffused light."
+      copy:
+        hook: "La diferencia que ves empieza con lo que usás cada mañana."
+        cuerpo: "Serum Vitamina C Aurora.\nDoce gotas. Una rutina.\nResultados que se notan."
+        cta: "Empezá hoy. Link en bio."
+        hashtags: ["#auroraskincare", "#skincareroutine", "#morningritual", "#vitaminacskin", "#pielsana"]
+
+    - nombre: slow-beauty
+      tipo: carrusel
+      formato: "4:5"
+      descripcion: "Campaña de lifestyle sobre la rutina consciente de cuidado de piel"
+      sistema_visual:
+        paleta_luz: "late afternoon golden window light, slow luxury warmth"
+        superficie: "linen cloth with dried botanicals and river stones"
+        elemento_continuidad: "serum bottle in ritual context"
+        tono_general: "lento, intencional y lujoso — slow beauty aesthetic"
+      slides:
+        - rol: hook
+          instruccion_kontext: "Keep the product in [IMAGE 1] exactly as shown, without any modifications. Styled on a linen cloth with dried botanicals and river stones beside it, late afternoon golden window light, slow luxury aesthetic, warm neutral palette. Shot on 85mm f/2, eye level, Kinfolk aesthetic. Vertical portrait 4:5, leave top 250px and bottom 250px clear."
+          copy_overlay: "Sin prisa. Con intención."
+        - rol: contexto
+          instruccion_kontext: "Keep the product in [IMAGE 1] exactly as shown, without any modifications. Bathroom ritual scene — product beside a small ceramic bowl of water with flower petals, soft candlelight glow mixing with morning window light, organic minimalist aesthetic. Shot on 50mm f/2, three-quarter angle. Vertical portrait 4:5, leave top 250px and bottom 250px clear."
+          copy_overlay: "Tu piel en su mejor versión"
+        - rol: cta
+          instruccion_kontext: "Keep the product in [IMAGE 1] exactly as shown, without any modifications. Clean editorial — product on white marble surface with a eucalyptus branch, perfect soft diffused morning light from the north, ultra minimal negative space composition, beauty brand photography style. Shot on 85mm f/2, eye level. Vertical portrait 4:5, leave top 250px and bottom 250px clear."
+          copy_overlay: "Formulado para las que saben"
+      copy:
+        hook: "Tu piel en su mejor versión, sin prisa."
+        cuerpo: "Formulado para las que saben lo que quieren.\nIngredientes botánicos. Concentraciones que funcionan."
+        cta: "Serum Aurora. Disponible online. Link en bio."
+        hashtags: ["#slowbeauty", "#auroraskincare", "#cosmeticanatural", "#skincareconsciente", "#pielluminosa", "#beautylatam"]
+
+    - nombre: aurora-post-unico
+      tipo: post_unico
+      formato: "4:5"
+      descripcion: "Post único de producto en escena editorial minimalista"
+      sistema_visual:
+        paleta_luz: "soft north window light, diffused warm neutral glow"
+        superficie: "travertine marble with eucalyptus branch"
+        elemento_continuidad: "Aurora serum centered in frame"
+        tono_general: "minimal, luminoso y editorial — skincare premium"
+      slides:
+        - rol: hero
+          instruccion_kontext: "Keep the product in [IMAGE 1] exactly as shown, without any modifications. Minimal editorial hero shot on travertine marble surface, single eucalyptus branch, soft diffused natural side light creating delicate shadows, Kinfolk magazine aesthetic, warm neutral tones, generous negative space. Shot on 85mm f/2, eye level, three-quarter angle. Vertical portrait 4:5, leave top 250px and bottom 250px clear."
+          copy_overlay: "Aurora Skincare."
+      copy:
+        hook: "Doce botanicals. Una rutina. Resultados que se notan."
+        cuerpo: "Vitamina C al 15%, estabilizada y sin irritación.\nTu piel. En su mejor versión."
+        cta: "Aurora Serum Vitamina C. Link en bio."
+        hashtags: ["#auroraskincare", "#vitaminacskincare", "#skincarenatural", "#pielluminosa", "#beautyargentina"]
+
+  generico:
+    - nombre: producto-hero
+      tipo: carrusel
+      formato: "4:5"
+      descripcion: "Campaña genérica de presentación de producto"
+      sistema_visual:
+        paleta_luz: "soft natural window light from the side, warm neutral tones"
+        superficie: "weathered wood or stone surface with contextual props"
+        elemento_continuidad: "product in its natural use context"
+        tono_general: "auténtico, cálido y editorial"
+      slides:
+        - rol: hook
+          instruccion_kontext: "Keep the product in [IMAGE 1] exactly as shown, without any modifications. Place it on a weathered wood surface with soft lateral window light, contextual props relevant to its use, warm natural tones. Shot on 85mm f/2.8, eye level at surface height. Vertical portrait 4:5, leave top 250px and bottom 250px clear."
+          copy_overlay: "Conocé el producto"
+        - rol: detalle
+          instruccion_kontext: "Keep the product in [IMAGE 1] exactly as shown, without any modifications. Show it in active use on a rustic kitchen counter, 50mm f/2 lens, warm afternoon light from a lateral window, hands interacting with it naturally, authentic lived-in environment. Vertical portrait 4:5, leave top 250px and bottom 250px clear."
+          copy_overlay: "En su elemento"
+        - rol: cta
+          instruccion_kontext: "Keep the product in [IMAGE 1] exactly as shown, without any modifications. Hero product elevated on a stone pedestal, shot on 85mm f/1.8, golden hour backlight from upper-right, warm rim light on product edges, textured blurred background with warm tones. Three-quarter angle looking slightly upward. Vertical portrait 4:5, leave top 250px and bottom 250px clear."
+          copy_overlay: "Disponible ahora"
+      copy:
+        hook: "El producto que estabas buscando."
+        cuerpo: "Calidad que se nota desde el primer uso.\nDiseñado para los que no se conforman."
+        cta: "Disponible en tiendas seleccionadas. Link en bio."
+        hashtags: ["#calidad", "#producto", "#lifestyle", "#diseño"]

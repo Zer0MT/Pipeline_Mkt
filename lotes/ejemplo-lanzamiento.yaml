@@ -1,0 +1,30 @@
+# Ejemplo de lote: pack completo para lanzamiento del Serum Vitamina C
+nombre: "Lanzamiento Serum Vitamina C"
+descripcion: "Pack de 7 imágenes para campaña de lanzamiento en Instagram y web"
+pausa_segundos: 2  # pausa entre llamadas a la API para respetar rate limits
+
+generaciones:
+  - marca: aurora-skincare
+    producto: serum-vitamina-c
+    plantilla: ecommerce-fondo-blanco
+    variaciones: 2
+
+  - marca: aurora-skincare
+    producto: serum-vitamina-c
+    plantilla: producto-bodegon
+    variaciones: 2
+
+  - marca: aurora-skincare
+    producto: serum-vitamina-c
+    plantilla: producto-lifestyle
+    variaciones: 1
+
+  - marca: aurora-skincare
+    producto: serum-vitamina-c
+    plantilla: editorial-flatlay
+    variaciones: 1
+
+  - marca: aurora-skincare
+    producto: serum-vitamina-c
+    plantilla: escena-ambiente
+    variaciones: 1

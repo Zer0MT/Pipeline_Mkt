@@ -1,0 +1,42 @@
+# Added by code-review-graph
+.code-review-graph/
+
+# Credenciales
+.env
+
+# Configuración local de IDE/herramientas (rutas de máquina específica)
+.claude/
+.cursor/
+.opencode.json
+.mcp.json
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+
+# Entorno virtual
+.venv/
+venv/
+
+# Outputs generados (binarios grandes)
+*.jpg
+*.jpeg
+*.png
+*.mp4
+*.webm
+
+# Pesos de LoRA (archivos muy grandes)
+*.safetensors
+*.ckpt
+*.pt
+
+# Directorios de outputs y referencias (solo rastrear estructura)
+marcas/*/outputs/*
+marcas/*/referencias/*
+marcas/*/loras/*
+!marcas/*/outputs/.gitkeep
+!marcas/*/referencias/.gitkeep
+!marcas/*/loras/.gitkeep

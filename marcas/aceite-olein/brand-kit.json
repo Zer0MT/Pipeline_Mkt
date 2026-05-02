@@ -1,0 +1,328 @@
+{
+  "version": "1.0",
+  "marca": {
+    "nombre": "Aceite Oleín",
+    "slug": "aceite-olein",
+    "sector": "aceite vegetal premium / freído",
+    "descripcion_corta": "El aceite profesional de alto rendimiento para freído profundo",
+    "publico_objetivo": "Hogares exigentes y negocios de food service en México que buscan máximo rendimiento, menor absorción de grasa y punto de humo superior"
+  },
+  "esencia": {
+    "personalidad": "Experta y técnica — sabe de temperaturas, puntos de humo y química culinaria. Eficiente, orientada al rendimiento. Resiliente: aguanta el calor y se mantiene impecable bajo presión. Premium sin ser inaccesible.",
+    "mision": "Ofrecer soluciones de freído de alto desempeño que garanticen texturas perfectas y máxima rentabilidad para los hogares y negocios de México.",
+    "vision": "Ser el aceite líder y referente en la categoría de freído profundo, reconocido por su innovación tecnológica y estabilidad térmica superior.",
+    "valores": [
+      "Rendimiento",
+      "Resistencia",
+      "Innovación",
+      "Calidad garantizada"
+    ]
+  },
+  "identidad_visual": {
+    "tono_visual": "Cálido, familiar y auténtico. Estética de cocina mexicana tradicional con luz natural de mediodía, colores terrosos y vibrantes. Comunica calidez del hogar, tradición culinaria y confianza generacional.",
+    "palabras_clave_estilo": [
+      "warm mexican family kitchen photography",
+      "traditional home cooking scene",
+      "talavera tiles colorful background",
+      "rustic warm wood surfaces",
+      "natural daylight golden hour tones",
+      "vibrant earthy terracotta colors",
+      "authentic mexican abuela cooking"
+    ],
+    "referencias_esteticas": [
+      "Cocinas tradicionales de Oaxaca, Puebla y Jalisco",
+      "Fotografía documental de familias mexicanas cocinando en casa",
+      "Estética visual de marcas mexicanas como Maseca, Herdez y La Costeña",
+      "Mercados tradicionales mexicanos con colores vibrantes, barro y talavera"
+    ],
+    "evitar": [
+      "fondos negros o industriales oscuros",
+      "iluminación dramática de estudio con sombras profundas",
+      "estética minimalista fría o nórdica",
+      "cocinas modernas de diseño sin personalidad",
+      "fotografía dark editorial europea",
+      "paletas monocromáticas o tonos fríos azulados"
+    ],
+    "referencias_fotograficas": [
+      "Saveur Magazine — cocinas reales, manos en acción, luz de ventana lateral cálida, texturas rugosas de madera y talavera",
+      "Fotografía culinaria de Diana Kennedy — autenticidad mexicana, luz natural sin artificio, imperfecciones que dan carácter",
+      "Bon Appétit food photography — close-ups con profundidad de campo, fondos vivos pero fuera de foco, momento de acción capturado",
+      "Mercado de San Juan Ciudad de México — colores vibrantes terracota y dorado, texturas de barro, cerámica y madera gastada"
+    ]
+  },
+  "escenas_prohibidas": [
+    "fondos blancos o neutros tipo ecommerce",
+    "flat lay genérico sin contexto cultural",
+    "cocina moderna minimalista tipo IKEA",
+    "fondo negro o very dark studio",
+    "persona mirando directo a cámara sonriendo forzado",
+    "studio setup con softboxes visibles o lighting rigs",
+    "fondo de madera sin textura ni desgaste",
+    "composición perfectamente simétrica y clínica"
+  ],
+  "referencias_instagram": {
+    "cuentas_referencia": [],
+    "cuentas_competencia": [],
+    "escenas_exitosas": [],
+    "hashtags_efectivos": [
+      "#oleín",
+      "#aceiteoleín",
+      "#aceite",
+      "#freídoprofundo",
+      "#comidafrita",
+      "#recetastradicionales",
+      "#recetasmexicanas",
+      "#comidamexicana",
+      "#comidatradicional",
+      "#sabormexicano",
+      "#hechoencasa",
+      "#antojitosmexicanos"
+    ],
+    "ultima_actualizacion": "2026-04-30T00:46:39.464970"
+  },
+  "paleta_colores": {
+    "primarios": [
+      {
+        "nombre": "Terracota Oleín",
+        "hex": "#C4663D",
+        "rgb": "196, 102, 61",
+        "cmyk": "0, 48, 69, 23",
+        "uso": "Color de marca — fondos cálidos, marcos y elementos de identidad"
+      },
+      {
+        "nombre": "Maíz Dorado",
+        "hex": "#E8B84B",
+        "rgb": "232, 184, 75",
+        "cmyk": "0, 21, 68, 9",
+        "uso": "Aceite en acción, alimentos dorados, elementos de calidez y freído perfecto"
+      }
+    ],
+    "secundarios": [
+      {
+        "nombre": "Crema Tradicional",
+        "hex": "#F5E6C8",
+        "rgb": "245, 230, 200",
+        "cmyk": "0, 6, 18, 4",
+        "uso": "Fondos cálidos neutros, superficies de mesa, tipografía sobre terracota"
+      },
+      {
+        "nombre": "Verde Nopal",
+        "hex": "#5B7B4E",
+        "rgb": "91, 123, 78",
+        "cmyk": "26, 0, 37, 52",
+        "uso": "Hierbas frescas, contraste natural, elementos de frescura culinaria"
+      }
+    ],
+    "acentos": [
+      {
+        "nombre": "Ámbar Freído",
+        "hex": "#E5A02A",
+        "rgb": "229, 160, 42",
+        "cmyk": "10, 40, 90, 0",
+        "uso": "Chispas de freído, aceite caliente, momentos de cocción en acción"
+      },
+      {
+        "nombre": "Barro Rojo",
+        "hex": "#A63228",
+        "rgb": "166, 50, 40",
+        "cmyk": "0, 70, 76, 35",
+        "uso": "CTAs urgentes, datos clave de rendimiento y precios"
+      },
+      {
+        "nombre": "Blanco Talavera",
+        "hex": "#FAFAF5",
+        "rgb": "250, 250, 245",
+        "cmyk": "0, 0, 2, 2",
+        "uso": "Tipografía limpia, texto sobre fondos oscuros terracota"
+      }
+    ],
+    "descripcion_uso": "Terracota dominante como base cálida de identidad. Maíz Dorado para producto en acción y alimentos. Crema para fondos neutros y legibilidad. Verde Nopal para frescura natural. Barro Rojo solo para urgencia y CTAs."
+  },
+  "iluminacion_preferida": {
+    "tipo_principal": "luz natural cálida de mediodía entrando por ventana lateral de cocina, con rebote suave en pared de azulejo o pintura blanca cálida",
+    "momento_dia": "mediodía o tarde temprana — luz solar directa y dorada, sensación de domingo familiar",
+    "calidad": "suave y envolvente, sombras cálidas y difusas, sin dureza artificial, tono dorado-ámbar dominante",
+    "evitar": "luz de estudio fría o dramática, sombras profundas artificiales, neones, iluminación azulada o de cocina industrial"
+  },
+  "ambientes_marca": {
+    "familiar": [
+      "cocina tradicional mexicana con azulejos de talavera en azul cobalto y terracota",
+      "mesa de madera rústica con mantel bordado floral y familia reunida al fondo",
+      "estufa de gas con sartén humeante, comal y utensilios de madera colgados en pared",
+      "cocina de rancho o casa de campo con vigas de madera, luz de ventana y barro decorativo"
+    ],
+    "producto_en_uso": [
+      "manos de mamá o abuela vertiendo aceite Oleín desde grifo dosificador hacia sartén vacía antes de encender el fuego",
+      "aceite dorado brillante cayendo sobre carnitas o pollo en sartén de hierro",
+      "tacos dorados friéndose en aceite limpio y brillante, manos familiares al fondo",
+      "papas fritas doradas cayendo en coladera sobre servilleta de papel, cocina familiar al fondo"
+    ],
+    "reunion_familiar": [
+      "mesa dominical con carnitas, tacos dorados y chicharrón, familia extendida reunida",
+      "patio o corredor de casa mexicana con mesa larga y comida recién frita",
+      "niños y adultos compartiendo tacos dorados crujientes con salsa y limón",
+      "abuela sirviendo desde la sartén mientras los nietos esperan con platos"
+    ],
+    "elementos_recurrentes": [
+      "tacos dorados crujientes con lechuga, crema y salsa roja",
+      "carnitas y chicharrón recién frito, dorado y brillante",
+      "papas fritas y pollo empanizado dorado con limón",
+      "tortillas friéndose en aceite limpio y chispeante",
+      "manos cocinando — abuela, mamá, familia",
+      "utensilios de barro, madera y azulejos de talavera coloridos"
+    ]
+  },
+  "logo_referencias": [
+    "marcas/aceite-olein/referencias/logo/logo-principal.png",
+    "marcas/aceite-olein/referencias/logo/logo-variante.png"
+  ],
+  "productos": [
+    {
+      "id": "bag-in-box",
+      "nombre": "Aceite Oleín Bag in Box",
+      "categoria": "aceite vegetal freído",
+      "formato": "envase Bag-in-Box con grifo dosificador",
+      "tipo_producto": "aceite-liquido-freido",
+      "accion_tipica": "verter desde grifo dosificador hacia sartén o freidora",
+      "usos_tipicos": [
+        "freír profundo",
+        "saltear",
+        "aderezar en frío"
+      ],
+      "descripcion_visual": "Envase Bag-in-Box negro mate con placa tipo insignia de marco dorado, logo Oleín en script dorado elegante, texto 'Bag in Box' en sans-serif blanco bold, grifo dosificador plateado",
+      "rutas_referencia": [],
+      "restricciones_fisicas_uso": [
+        "aceite se agrega ANTES de encender el fuego o con sartén fría/tibia",
+        "NUNCA verter aceite sobre comida ya friéndose o aceite ya caliente",
+        "el grifo dosificador se usa con la sartén fuera del fuego o a temperatura inicial baja",
+        "el Bag-in-Box no se pone sobre superficies calientes",
+        "escena correcta: mano abriendo grifo hacia sartén VACÍA o con comida CRUDA sin aceite",
+        "escena correcta: producto en segundo plano mientras comida crujiente se muestra en primer plano ya cocinada",
+        "NUNCA: aceite hirviendo — el aceite no hierve, se sobrecalienta y humea"
+      ],
+      "lora_entrenado": null,
+      "lora_url": null,
+      "trigger_word_lora": null,
+      "peso_lora_recomendado": 0.85
+    }
+  ],
+  "especificaciones_tecnicas": {
+    "fotografia": {
+      "tipo_camara": "Canon EOS R5 o Sony A7 IV, full frame mirrorless",
+      "lente_preferida": "50mm f/1.8 o 85mm f/2.8 — natural, no distorsión, perspectiva humana",
+      "profundidad_campo": "selectiva con bokeh cálido y suave, fondo de cocina familiar reconocible pero difuso",
+      "composicion": "regla de tercios con énfasis en manos, comida y contexto familiar, ángulos naturales a altura de mesa o ligeramente superiores",
+      "estilo_postproduccion": "colores cálidos saturados, sombras abiertas y cálidas, altas luces doradas, sin grano, sensación de fotografía familiar auténtica"
+    },
+    "video": {
+      "movimientos_camara_preferidos": [
+        "slow motion macro aceite cayendo",
+        "dolly in dramático hacia producto",
+        "overhead 360 lento sobre comida crujiente",
+        "tilt up desde comida hacia logo"
+      ],
+      "duracion_tipica": "5-8 segundos",
+      "ritmo": "dinámico pero elegante, cortes precisos"
+    }
+  },
+  "formatos_salida": {
+    "instagram_post": {
+      "ancho": 1080,
+      "alto": 1080,
+      "ratio": "1:1"
+    },
+    "instagram_story": {
+      "ancho": 1080,
+      "alto": 1920,
+      "ratio": "9:16"
+    },
+    "instagram_reel": {
+      "ancho": 1080,
+      "alto": 1920,
+      "ratio": "9:16"
+    },
+    "web_hero": {
+      "ancho": 1920,
+      "alto": 1080,
+      "ratio": "16:9"
+    },
+    "ecommerce_producto": {
+      "ancho": 2000,
+      "alto": 2000,
+      "ratio": "1:1"
+    }
+  },
+  "modelos_recomendados": {
+    "imagen_producto_consistente": "fal-ai/flux-pro/kontext",
+    "imagen_escena_creativa": "fal-ai/flux-pro/v1.1-ultra",
+    "imagen_lifestyle": "fal-ai/seedream-4",
+    "video_producto": "fal-ai/kling-video/v2.5/pro/image-to-video",
+    "upscaling": "fal-ai/clarity-upscaler"
+  },
+  "tono_de_voz": {
+    "personalidad": "Cálido y cómplice — habla como la cocinera experimentada que conoce el secreto, no como el ingeniero que lo explica. Respaldado por datos técnicos como validación, no como argumento central.",
+    "estilo": "Orgullo culinario primero, datos técnicos como soporte. Beneficios tangibles y visuales ('queda dorado, no grasoso') antes que especificaciones ('punto de humo: 230°C'). Educativo sobre el resultado, no sobre la ciencia.",
+    "ejemplos_copy": [
+      "Queda dorado, crujiente, sin saber a aceite quemado. Así debe quedar.",
+      "El secreto no es la receta. Es el aceite. 230°C sin degradarse.",
+      "Oleín Bag in Box: el aceite que aguanta tus carnitas, tus tacos y tu viernes.",
+      "Crujiente garantizado. Sabor limpio. Aceite que rinde de verdad."
+    ]
+  },
+  "voz_marca": {
+    "tono": "cálido y cómplice con quien cocina — habla como la que sabe el secreto, con datos técnicos como respaldo de credibilidad, no como argumento principal",
+    "ejemplos_propios": [
+      "Queda dorado, crujiente, sin saber a aceite quemado. Así deben quedar.",
+      "El secreto de que las carnitas queden perfectas no es el tiempo — es el aceite.",
+      "A 230°C tu comida se sella sola. Menos grasa adentro, más crujiente afuera.",
+      "Las que saben, saben. No es cualquier aceite.",
+      "Para el domingo de carnitas, para el miércoles de tacos dorados: Oleín aguanta lo que le eches.",
+      "No quema. No humea. No arruina el sabor. Solo fríe bien.",
+      "Así fríen las que saben — sin que el aceite huela a todo el día.",
+      "El resultado que detiene el scroll es el que tú puedes hacer en casa.",
+      "Fríe limpio. Sirve con orgullo.",
+      "El aceite que no te arruina el aceite ni te arruina el sabor."
+    ],
+    "verbos_clave": [
+      "rendir",
+      "aguantar",
+      "quedar",
+      "trabajar",
+      "durar"
+    ],
+    "no_decir": [
+      "delicioso",
+      "especial",
+      "único",
+      "amor por cocinar",
+      "tu familia merece"
+    ],
+    "evitar": [
+      "delicioso",
+      "especial",
+      "único",
+      "amor por cocinar",
+      "tu familia merece"
+    ]
+  },
+  "sistema_visual_default": {
+    "paleta_luz": "natural warm daylight from lateral kitchen window, soft bounce off talavera tile wall or warm cream paint, golden-hour warmth at noon — cocina mexicana de domingo familiar",
+    "superficie": "rustic weathered wood table with natural grain and warm patina, OR colorful talavera tile counter in cobalt blue and terracotta, OR embroidered Mexican tablecloth with warm off-white base",
+    "elemento_continuidad": "Oleín golden oil — flowing from dosificador spout into an empty cold pan before cooking starts, or coating golden crispy food already plated, or catching warm window light in a transparent drizzle",
+    "tono_general": "cálido, vibrante y auténtico — cocina de abuela mexicana un domingo al mediodía. Terracota, crema y dorado ámbar. Sin frialdad, sin artificios, con alma familiar.",
+    "camara": "Canon EOS R5 o Sony A7 IV, 50mm o 85mm, f/2.8–f/4, luz natural predominante, colores cálidos saturados sin grano exagerado, estilo documental familiar",
+    "angulos_preferidos": [
+      "45° lateral con fondo de cocina familiar viva",
+      "perspectiva de comensal — manos de familia sirviendo o compartiendo",
+      "overhead plato completo con contexto de mesa familiar",
+      "close-up de alimento dorado crujiente con vapor y fondo cálido"
+    ],
+    "prohibido": [
+      "fondos negros o muy oscuros",
+      "iluminación dramática artificial con sombras profundas",
+      "estética industrial, minimalista o nórdica",
+      "fondos blancos vacíos de ecommerce genérico",
+      "composiciones sin contexto humano, familiar o cultural mexicano"
+    ]
+  }
+}

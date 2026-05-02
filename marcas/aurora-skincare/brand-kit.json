@@ -1,0 +1,169 @@
+{
+  "version": "1.0",
+  "marca": {
+    "nombre": "Aurora Skincare",
+    "slug": "aurora-skincare",
+    "sector": "cosmética natural",
+    "descripcion_corta": "Skincare botánico premium inspirado en la naturaleza nórdica",
+    "publico_objetivo": "Mujeres 28-45 años, conscientes, urbanas, valoran ingredientes naturales y diseño minimalista"
+  },
+  "identidad_visual": {
+    "tono_visual": "Minimalista, sereno, orgánico, lujo silencioso. Atmósferas calmadas con luz natural suave. Nunca recargado, nunca estridente.",
+    "palabras_clave_estilo": [
+      "minimalist editorial",
+      "scandinavian aesthetic",
+      "soft natural light",
+      "organic textures",
+      "muted earth tones",
+      "kinfolk magazine style",
+      "quiet luxury"
+    ],
+    "referencias_esteticas": [
+      "Revista Kinfolk",
+      "Fotografía Hasselblad medium format",
+      "Estilo visual de Aesop brand photography",
+      "Bodegones nórdicos contemporáneos"
+    ],
+    "evitar": [
+      "saturación alta",
+      "iluminación dura tipo flash",
+      "fondos coloridos",
+      "composiciones recargadas",
+      "estética kitsch o vintage",
+      "elementos digitales o futuristas"
+    ],
+    "referencias_fotograficas": [
+      "Revista Kinfolk Vol. 20-30 — espacios negativos amplios, luz lateral suave de mañana, texturas lino y cerámica sin esmaltar",
+      "Aesop brand photography — producto en contexto real, nunca flotando, superficies mármol y madera de roble, paleta neutra cálida",
+      "Fotografía Hasselblad medium format editorial — grain analógico sutil, transiciones tonal suaves, profundidad de campo mínima",
+      "Molly Baz cookbook photography — primer plano íntimo, saturación contenida, luz imperfecta que da autenticidad"
+    ]
+  },
+  "escenas_prohibidas": [
+    "fondo blanco plano tipo ecommerce genérico",
+    "estudio fotográfico con luz artificial uniforme",
+    "flat lay simétrico y clínico",
+    "persona mirando a cámara sonriendo con producto en mano",
+    "fondos coloridos o saturados",
+    "composición muy recargada con muchos props",
+    "iluminación fría azulada o con flash directo",
+    "cocinas modernas o espacios futuristas"
+  ],
+  "referencias_instagram": {
+    "cuentas_referencia": [],
+    "cuentas_competencia": [],
+    "escenas_exitosas": [],
+    "hashtags_efectivos": [],
+    "ultima_actualizacion": null
+  },
+  "paleta_colores": {
+    "primarios": [
+      {"nombre": "beige hueso", "hex": "#F5EFE6"},
+      {"nombre": "verde salvia", "hex": "#A8B5A0"},
+      {"nombre": "marrón terracota suave", "hex": "#C9A88C"}
+    ],
+    "secundarios": [
+      {"nombre": "blanco roto", "hex": "#FAF7F2"},
+      {"nombre": "negro carbón", "hex": "#2B2826"}
+    ],
+    "acentos": [
+      {"nombre": "dorado mate", "hex": "#B8956A"}
+    ],
+    "descripcion_uso": "Paleta cálida y terrosa. Predominan beiges y verdes apagados. Dorado mate solo en detalles puntuales."
+  },
+  "iluminacion_preferida": {
+    "tipo_principal": "luz natural lateral suave de ventana",
+    "momento_dia": "primera hora de la mañana o atardecer dorado",
+    "calidad": "difusa, con sombras suaves y largas",
+    "evitar": "luz cenital dura, flash directo, neones, luz artificial fría"
+  },
+  "ambientes_marca": {
+    "interior": [
+      "estudio minimalista con paredes de yeso natural",
+      "mesa de mármol travertino sobre fondo neutro",
+      "rincón de baño nórdico con cerámica artesanal",
+      "encimera de madera de roble claro junto a ventana"
+    ],
+    "exterior": [
+      "jardín mediterráneo al amanecer",
+      "playa nórdica de arena clara con bruma",
+      "campo de lavanda en luz dorada",
+      "bosque escandinavo al alba"
+    ],
+    "elementos_recurrentes": [
+      "rama de eucalipto fresco",
+      "piedras de río pulidas",
+      "lino arrugado natural",
+      "cerámica artesanal sin esmaltar",
+      "vidrio facetado",
+      "flores secas neutras"
+    ]
+  },
+  "logo_referencias": [
+    "marcas/aurora-skincare/referencias/logo/logo-principal.png",
+    "marcas/aurora-skincare/referencias/logo/logo-variante.png"
+  ],
+  "productos": [
+    {
+      "id": "serum-vitamina-c",
+      "nombre": "Serum Vitamina C Aurora",
+      "categoria": "skincare",
+      "formato": "frasco gotero ámbar de 30ml",
+      "tipo_producto": "serum-facial-liquido",
+      "accion_tipica": "aplicar con gotero en rostro limpio, masajear suavemente hacia arriba",
+      "usos_tipicos": ["rutina de mañana", "rutina de noche", "tratamiento iluminador", "hidratación profunda"],
+      "descripcion_visual": "Frasco de cristal ámbar oscuro con gotero negro mate y etiqueta minimalista beige con tipografía serif fina",
+      "rutas_referencia": [
+        "marcas/aurora-skincare/referencias/producto/serum-frontal.jpg",
+        "marcas/aurora-skincare/referencias/producto/serum-lateral.jpg",
+        "marcas/aurora-skincare/referencias/producto/serum-cenital.jpg"
+      ],
+      "lora_entrenado": null,
+      "trigger_word_lora": null,
+      "peso_lora_recomendado": 0.85
+    }
+  ],
+  "especificaciones_tecnicas": {
+    "fotografia": {
+      "tipo_camara": "medium format digital",
+      "lente_preferida": "85mm f/1.8 o 50mm f/2",
+      "profundidad_campo": "poco profunda con bokeh suave",
+      "composicion": "regla de tercios, espacios negativos amplios",
+      "estilo_postproduccion": "ligero grain analógico, contraste suave, tonos cálidos"
+    },
+    "video": {
+      "movimientos_camara_preferidos": [
+        "slow dolly in",
+        "subtle parallax",
+        "slow rotation 90 grados",
+        "tilt up suave"
+      ],
+      "duracion_tipica": "5-8 segundos",
+      "ritmo": "lento, contemplativo"
+    }
+  },
+  "formatos_salida": {
+    "instagram_post": {"ancho": 1080, "alto": 1080, "ratio": "1:1"},
+    "instagram_story": {"ancho": 1080, "alto": 1920, "ratio": "9:16"},
+    "instagram_reel": {"ancho": 1080, "alto": 1920, "ratio": "9:16"},
+    "web_hero": {"ancho": 1920, "alto": 1080, "ratio": "16:9"},
+    "ecommerce_producto": {"ancho": 2000, "alto": 2000, "ratio": "1:1"}
+  },
+  "modelos_recomendados": {
+    "imagen_producto_consistente": "fal-ai/flux-pro/kontext",
+    "imagen_escena_creativa": "fal-ai/flux-pro/v1.1-ultra",
+    "imagen_lifestyle": "fal-ai/seedream-4",
+    "video_producto": "fal-ai/kling-video/v2.5/pro/image-to-video",
+    "upscaling": "fal-ai/clarity-upscaler"
+  },
+  "voz_marca": {
+    "tono": "poético pero preciso, cercano sin ser informal, evita el marketing vacío",
+    "no_decir": ["anti-edad", "rejuvenece", "milagroso", "revolucionario", "100% efectivo", "la mejor crema"],
+    "ejemplos_propios": [
+      "Vitamina C estabilizada al 15%. Luminosidad sin irritación.",
+      "Tu piel en su mejor versión, sin prisa.",
+      "Formulado para las que saben lo que quieren.",
+      "Doce botanicals. Una rutina. Resultados que se notan."
+    ]
+  }
+}
