@@ -1,184 +1,210 @@
 {
-  "brand_kit_hash": "b7ca5040221a",
+  "brand_kit_hash": "b5aa5293946b",
   "campañas": {
-    "bag-in-box": {
-      "generado_en": "2026-05-01T18:03:27.626298",
+    "botella-pet-845ml": {
+      "generado_en": "2026-05-02T16:05:07.593122",
       "campañas": [
         {
-          "nombre": "FreírConPerfección",
+          "nombre": "rendimiento-temperatura-economia",
           "tipo": "carrusel",
           "formato": "4:5",
-          "descripcion": "Rendimiento y temperatura perfectos",
+          "descripcion": "Carrusel de beneficio técnico: rendimiento, punto de humo 230°C y economía del aceite Oleín",
           "sistema_visual": {
-            "paleta_luz": "natural cálida",
-            "superficie": "rustic weathered wood",
-            "elemento_continuidad": "oleo dorado",
-            "tono_general": "cálido y familiar"
+            "paleta_luz": "noon warm daylight from left lateral kitchen window, soft bounce off cream-painted wall, golden-amber tones throughout",
+            "superficie": "rustic weathered oak table with visible grain and worn patina, occasional talavera tile counter edge in cobalt blue",
+            "elemento_continuidad": "Oleín 845ml bottle always present — tilted pouring into cold pan (slides 1-2) or standing upright as witness beside plated food (slides 3-5)",
+            "tono_general": "documentary kitchen realism, Saveur Magazine editorial warmth, unretouched authentic Mexican home cooking"
           },
           "slides": [
             {
               "rol": "hook",
-              "instruccion_kontext": "Keep the product in [IMAGE 1] exactly as shown, without any modifications. The Bag-in-Box rests on a rustic wooden table, a hand opens the silver dosing tap and golden oil flows into an empty cast iron pan before cooking starts, fine amber oil droplets suspended in warm backlight, thin steam-like heat shimmer rising from the dry pan. Shot on 85mm f/1.4, soft north window light lateral-left, talavera tile wall in cobalt blue and terracotta behind, warm golden bokeh from familia kitchen. Vertical portrait 4:5, leave top 250px and bottom 250px clear.",
-              "copy_overlay": "**Dorado**"
+              "escena_tipo": "hook",
+              "instruccion_kontext": "Keep the product in [IMAGE 1] exactly as shown, without any modifications — transparent PET bottle with golden crown band, black label, black cap. Do not alter label text or bottle shape. A weathered oak table surface, the Oleín bottle stands upright in the left third of frame, catching noon window light through its transparent body so the golden amber oil glows from inside. In the right two-thirds, a cold empty cast iron pan sits flat on the table, waiting — no food, no heat, no steam. A woman's hand (wedding ring visible, no nail polish, natural skin texture) rests on the bottle neck as if about to tilt it. CAMERA: shot on Canon EOS R5, 50mm f/1.8, eye-level angle at table surface height. LIGHT: single kitchen window left, noon sun slanting 25 degrees across table — amber oil inside bottle catches full backlight, glowing like liquid gold. BACKGROUND (out of focus): blurred talavera tile wall in cobalt blue and cream behind, a hanging dried chile ristra barely visible upper right. IMPERFECTIONS: faint oil fingerprint smudge on bottle lower body, slight wood scratch mark on table surface near pan handle. STYLE: documentary editorial food photography, Saveur Magazine kitchen-table style. Not commercial. Not staged. AVOID: six fingers on hand, bottle label obscured, oil already in pan, steam or heat in pan, floating bottle, symmetrical centered composition, any food in the pan. Vertical portrait 4:5, leave top 250px and bottom 250px clear.",
+              "copy_overlay": "¿CUÁNTO RINDE DE VERDAD?"
             },
             {
-              "rol": "beneficio",
-              "(instruccion_kontext)": "...sartén con aceite dorado y vapor...",
-              "copy_overlay": "**Crujiente**",
-              "instruccion_kontext": "Keep the product in [IMAGE 1] exactly as shown, without any modifications. Use 85mm f/1.4 lens with natural warm daylight from lateral kitchen window, soft bounce off talavera tile wall. Set on cobalt blue and terracotta talavera tile counter with subtle steam rising from oil surface. Highlight golden-hour warmth at noon in rustic Mexican Sunday kitchen scene with embroidered tablecloth in background. Vertical portrait 4:5, leave top 250px and bottom 250px clear."
+              "rol": "desarrollo",
+              "escena_tipo": "accion",
+              "instruccion_kontext": "Keep the product in [IMAGE 1] exactly as shown, without any modifications. Transparent PET bottle, golden crown band, black label intact — do not alter the bottle silhouette, label design, or proportions in any way. A hand tilts the Oleín bottle at 45 degrees over a cold empty cast iron skillet resting on a weathered oak table with visible natural grain and warm amber patina — a thin, unbroken stream of golden amber oil falls 8cm from bottle mouth to pan center, catching lateral window light mid-fall with a bright translucent amber core. No food in the pan. The pan is cold and completely dry before this first pour. Thin amber droplets suspended at the base of the stream where oil meets the cold cast iron surface, creating a soft golden pool with subtle surface tension rings. CAMERA: shot on Canon EOS R5, 85mm f/1.4, low angle 15 degrees above table surface, slightly left of center. LIGHT: single kitchen window to the left, noon warm daylight entering at 30 degrees — oil stream lit from behind creating a translucent amber glow, soft bounce off a warm cream-painted wall to the right filling shadows gently with golden warmth. BACKGROUND (out of focus): blurred talavera tile backsplash in cobalt blue and terracotta tones, a wooden spoon resting on the tile ledge, soft warm highlights on tile glaze. IMPERFECTIONS: one tiny oil droplet resting on the cast iron pan rim, natural hand skin texture with visible knuckle lines and natural warmth. STYLE: documentary editorial food photography, Bon Appétit hands-in-action close-up — not commercial, not staged, not symmetrical. AVOID: sizzling pan, steam, food of any kind in pan, deformed or extra fingers, disconnected oil stream, oil stream not originating from bottle mouth, symmetrical clinical composition, white or neutral ecommerce backgrounds, modern minimalist IKEA-style kitchen, dark studio backgrounds, forced smiles toward camera, visible softboxes or lighting rigs. Vertical portrait 4:5, leave top 250px and bottom 250px clear.",
+              "copy_overlay": "UN CHORRO. CUBRE TODO."
+            },
+            {
+              "rol": "desarrollo",
+              "escena_tipo": "detalle",
+              "instruccion_kontext": "Keep the product in [IMAGE 1] exactly as shown, without any modifications — full Oleín 845ml bottle with crown band and black label fully visible, no cropping, no alterations to the bottle. The bottle stands upright on a colorful talavera tile counter in cobalt blue and terracotta. Beside it, a small clay bowl holds four raw garlic cloves and two dried ancho chiles. A handwritten paper tag leans against the bottle reading '230°C' in thick black marker. The oil inside the transparent PET bottle glows warm amber, and a faint condensation ring sits on the tile surface near the bottle base — atmospheric detail suggesting the bottle was just set down from a cool shelf. One loose garlic paper skin fragment rests naturally on the tile. CAMERA: shot on Sony A7 IV, 90mm macro f/2.8, three-quarter angle from above-right at 40 degrees. LIGHT: single lateral kitchen window to the right, noon natural warm daylight slanting at 35 degrees across the tile counter — golden light catches the crown band relief and the amber oil glow inside the bottle, with soft bounce off a warm cream painted wall behind. BACKGROUND (out of focus): blurred warm cream kitchen wall, edge of a weathered wooden cutting board, partial view of a terracotta pot — all rendered as soft bokeh. STYLE: documentary editorial food photography, Diana Kennedy Mexican Sunday kitchen still life — not commercial, not staged. AVOID: dark background, black surface, modern minimalist counter, white sterile surface, any food being cooked, steam, studio lighting, softboxes, symmetric clinical composition. Vertical portrait 4:5, leave top 250px and bottom 250px clear.",
+              "copy_overlay": "230°C. SIN HUMO. SIN SABOR."
+            },
+            {
+              "rol": "cierre",
+              "escena_tipo": "hero",
+              "instruccion_kontext": "Keep the product in [IMAGE 1] exactly as shown, without any modifications — Oleín 845ml bottle fully visible, label forward. Do not alter bottle shape or label. A clay plate holds a mound of freshly fried chicharrón — golden, shatteringly crispy, with visible air pockets and rough textured surface. The plate sits on a worn embroidered Mexican tablecloth with off-white base and red-orange floral border. The Oleín bottle stands upright in soft focus in the background upper-left third, identifiable but not dominating. A small clay salsa bowl and three folded corn tortillas complete the scene. No hands in frame. CAMERA: shot on Canon EOS R5, 85mm f/1.8, three-quarter angle from above at 50 degrees, focused on chicharrón texture. LIGHT: single kitchen window left, noon sun at 25 degrees across tablecloth — light rakes across chicharrón surface revealing every crispy ridge and bubble. BACKGROUND (out of focus): soft blurred talavera tile wall, out-of-focus Oleín bottle with golden crown band catching window light. IMPERFECTIONS: small chicharrón crumb fallen on tablecloth, slight oil sheen on clay plate rim. STYLE: documentary editorial food photography, Saveur Magazine hero food shot. Not commercial. Not staged. AVOID: food that looks raw or undercooked, greasy-looking food, product in sharp focus competing with food, symmetrical composition, any modern kitchen elements. Vertical portrait 4:5, leave top 250px and bottom 250px clear.",
+              "copy_overlay": "CRUJIENTE. NO GRASOSO. LISTO."
+            },
+            {
+              "rol": "cta",
+              "escena_tipo": "cta",
+              "instruccion_kontext": "Keep the product in [IMAGE 1] exactly as shown, without any modifications. The Oleín 845ml bottle — golden crown band, black label fully legible, black cap — stands centered on a rustic weathered oak table with visible natural grain, warm amber patina, and a faint wood crack running across the lower foreground. A woman's hand (abuela-age, natural skin, no nail polish, silver wedding band) rests open palm beside the bottle in a welcoming gesture — not holding it, just present and warm. Scattered around the base: three dried pasilla chiles, a halved raw onion showing rings, and a few grains of coarse salt on the wood surface. Atmospheric detail: a faint warm condensation halo on the bottle's lower PET surface catches the lateral light, suggesting the cool oil inside against the warm kitchen air — a subtle moisture ring on the wood beneath the bottle adds quiet life to the scene. CAMERA: Canon EOS R5, 85mm f/2.0, eye-level angle at table height, slightly right of center. LIGHT: single lateral kitchen window from the left, noon sun at 20 degrees casting a warm band of light across the bottle center, illuminating the label gold frame and crown band relief, with a soft bounce off a cobalt blue talavera tile wall to the right adding cool-warm contrast. BACKGROUND (out of focus): blurred cobalt blue talavera tile wall with hand-painted terracotta floral motifs, soft warm cream painted section, barely visible hanging kitchen towel with Mexican stripe pattern. One small dried chile seed rests on the wood surface near the bottle base. STYLE: documentary editorial food photography, Saveur Magazine product-in-context. Not commercial. Not staged. AVOID: bottle floating without surface contact, hand gripping bottle forcefully, food being cooked, steam from hot oil, any symmetrical or catalog-style layout, white or neutral background, studio setup. Vertical portrait 4:5, leave top 250px and bottom 250px clear.",
+              "copy_overlay": "GUÁRDALO PARA EL VIERNES"
             }
           ],
           "copy": {
-            "hook": "¿Sabes a cuánto debe estar tu aceite?",
-            "cuerpo": "A 230°C sella sin quemar. Menos grasa adentro, más crujiente afuera.\nAgua y aceite no se mezclan. Oleín no arruina la fritura.",
-            "cta": "Guarda este dato para freír mejor",
+            "hook": "845ml que rinden más porque no se queman a la primera fritura. Así funciona Oleín.",
+            "cuerpo": "Punto de humo alto = más frituras por botella.\nNo se degrada rápido, no amarga el aceite, no arruina la tanda.\nUna botella PET 845ml aguanta varias rondas sin cambiarla a la mitad.",
+            "cta": "Guarda este post para la próxima vez que vayas al super. Ya sabes cuál llevar.",
             "hashtags": [
+              "#oleín",
               "#aceiteoleín",
               "#freídoprofundo",
               "#comidafrita",
               "#recetasmexicanas",
-              "#aceite",
+              "#comidatradicional"
+            ]
+          }
+        },
+        {
+          "nombre": "resultado-plato-momento-perfecto",
+          "tipo": "carrusel",
+          "formato": "4:5",
+          "descripcion": "Carrusel lifestyle gastronómico: el resultado en el plato y el momento del freído perfecto como experiencia sensorial y cultural",
+          "sistema_visual": {
+            "paleta_luz": "warm noon lateral window light with golden-amber cast, soft diffusion from talavera tile bounce, no artificial fill",
+            "superficie": "embroidered Mexican tablecloth off-white with floral border OR clay and barro negro plate surfaces OR worn oak table",
+            "elemento_continuidad": "Oleín golden oil presence — as witness bottle in background or as golden sheen visible on plated food surface",
+            "tono_general": "Bon Appétit food editorial meets Diana Kennedy documentary authenticity — sensory food photography, real Mexican kitchen, unretouched"
+          },
+          "slides": [
+            {
+              "rol": "hook",
+              "escena_tipo": "hero",
+              "instruccion_kontext": "Keep the product in [IMAGE 1] exactly as shown, without any modifications — Oleín 845ml bottle fully visible in background, label forward, golden crown band catching light. Do not alter bottle. A barro negro clay plate dominates the foreground: a pile of golden carnitas — pork confit, caramelized edges, irregular torn pieces with visible crispy bark and juicy interior. Beside them, three folded corn tortillas, a small molcajete with salsa verde, and a halved lime. The Oleín bottle stands out of focus in the background right third, recognizable but secondary. No hands in frame. Pure food hero shot. CAMERA: shot on Canon EOS R5, 85mm f/1.6, 45-degree angle from above-right, focused on carnitas surface texture. LIGHT: single kitchen window left, noon sun at 30 degrees raking across carnitas — every caramelized edge and crispy fragment catches warm gold light, deep amber shadows in crevices. BACKGROUND (out of focus): soft blurred embroidered tablecloth with orange floral motif, Oleín bottle silhouette recognizable, talavera tile edge barely visible. IMPERFECTIONS: small carnitas drip of rendered fat on plate rim, one tortilla edge slightly charred. STYLE: documentary editorial food photography, Bon Appétit hero plate, Diana Kennedy Mexican food authenticity. Not commercial. Not staged. AVOID: food that looks raw or pale, plastic-looking meat, symmetrical plating, modern restaurant aesthetic, white plate, any steam implying boiling. Vertical portrait 4:5, leave top 250px and bottom 250px clear.",
+              "copy_overlay": "ASÍ DEBEN QUEDAR."
+            },
+            {
+              "rol": "desarrollo",
+              "escena_tipo": "closeup",
+              "instruccion_kontext": "Keep the product in [IMAGE 1] exactly as shown, without any modifications — only a small portion of the Oleín bottle is visible in extreme background, out of focus. Do not alter the bottle. Extreme macro close-up of a single piece of carnita being pulled apart by two hands — the interior shows juicy strands of pork, the exterior shows a shatteringly crispy caramelized bark with golden-brown color graduating to deep amber. Tiny wisps of steam rise from the torn interior. The surface of the crispy bark has visible texture: small bubbles, crackle lines, rendered fat pockets. Shot at extreme proximity. CAMERA: shot on Canon EOS R5, 100mm macro f/2.5, straight-on angle at food level, focused on the torn crispy edge. LIGHT: single kitchen window left, noon sun at 25 degrees — crispy bark surface catches full raking light showing every ridge and bubble, interior steam backlit. BACKGROUND (out of focus): blurred embroidered tablecloth warm tones, extreme blur of bottle crown band golden shape. IMPERFECTIONS: rendered fat droplet on lower hand thumb, small carbon char fleck on one bark edge. STYLE: documentary editorial food photography, Bon Appétit extreme close-up texture shot. Not commercial. Not staged. AVOID: raw-looking meat, pale unseasoned surface, six fingers, symmetrical hand position, any sauce poured over the food in this moment. Vertical portrait 4:5, leave top 250px and bottom 250px clear.",
+              "copy_overlay": "POR FUERA SELLA. POR DENTRO JUGO."
+            },
+            {
+              "rol": "desarrollo",
+              "escena_tipo": "accion",
+              "instruccion_kontext": "Keep the product in [IMAGE 1] exactly as shown, without any modifications. The Oleín 845ml PET bottle stands on a weathered wood counter behind the stove, slightly out of focus but identifiable by its crown band shape and label — do not alter or modify the bottle in any way. SCENE: A well-seasoned cast iron skillet sits on a gas burner, flame off or just lit. A woman's forearm and hand (no face visible, wearing a floral cotton apron in warm coral tones, natural brown skin, small silver ring on index finger) holds the Oleín bottle at a gentle tilt — pouring a thin, steady stream of golden oil into the empty skillet before the chicken goes in. The oil catches the lateral window light as it falls, creating a translucent amber ribbon mid-air between bottle spout and pan surface. Beside the skillet, raw chicken pieces rest on a small ceramic plate with hand-painted blue talavera rim, skin-side up, waiting to be added. CAMERA: shot on Sony A7 IV, 85mm f/1.8, slightly above eye-level at stove height, angled 25 degrees from above. LIGHT: single kitchen window to the right, warm noon daylight slanting 40 degrees across the stovetop — golden-hour warmth bouncing softly off cobalt blue and terracotta talavera tile backsplash, illuminating the oil stream and casting a warm glow on the cast iron surface. BACKGROUND (out of focus): blurred cobalt blue talavera tile backsplash with hand-painted floral motifs, the Oleín bottle silhouette in soft focus on the weathered wood counter, edge of a terracotta spice pot, small dried chili bunch hanging on the wall. ATMOSPHERIC DETAIL: thin translucent ribbon of oil in mid-pour frozen in frame, warm light refracting through the falling oil creating a golden shimmer, faint steam rising from the warm skillet surface, soft natural lens bokeh on background tiles. IMPERFECTIONS: small oil drop on the wooden counter surface near the bottle base, slight worn patina on cast iron handle, natural fabric wrinkle at apron wrist. STYLE: documentary editorial food photography, Saveur Magazine Sunday family cooking. Not commercial. Not staged. AVOID: pouring oil over already-hot food or food already in the pan, bottle tilted aggressively or squeezed, boiling or bubbling oil, disconnected hand from bottle, six fingers, modern induction or glass cooktop, white or neutral ecommerce background, perfectly symmetrical clinical composition, studio softboxes or visible lighting rigs. Vertical portrait 4:5, leave top 250px and bottom 250px clear.",
+              "copy_overlay": "SE SELLA SOLA. TÚ SOLO ESPERAS."
+            },
+            {
+              "rol": "desarrollo",
+              "escena_tipo": "familia",
+              "instruccion_kontext": "Keep the product in [IMAGE 1] exactly as shown, without any modifications — Oleín bottle visible as one element among several on the table. Do not alter bottle. Overhead cenital shot of a Sunday family table: embroidered Mexican tablecloth with warm off-white base and cobalt blue floral border. On the table: a clay cazuela with carnitas, a basket of corn tortillas wrapped in a striped cloth, three clay bowls with salsas, a plate of sliced radishes and cilantro, two glass bottles of Jarritos, and the Oleín bottle standing among the serving dishes. Four sets of hands reach toward the food from the four corners — different ages visible (child hand, young adult, older woman with silver ring). No faces. CAMERA: shot on Canon EOS R5, 35mm f/2.8, straight overhead 90 degrees, centered on cazuela. LIGHT: single kitchen window top-left, noon sun at 20 degrees across table surface — warm light pools on tablecloth center, clay bowls cast short soft shadows. BACKGROUND (out of focus): none — overhead shot, table fills frame edge to edge. IMPERFECTIONS: salsa drip on tablecloth near bowl, one tortilla half-unfolded from basket, crumbs near bread area. STYLE: documentary editorial food photography, Saveur Magazine Sunday table overhead. Not commercial. Not staged. AVOID: empty hands not reaching for food, forced smiling faces entering frame, modern plates or cutlery, symmetrical arrangement of dishes, floating objects. Vertical portrait 4:5, leave top 250px and bottom 250px clear.",
+              "copy_overlay": "DOMINGO. MESA LLENA. SIEMPRE."
+            },
+            {
+              "rol": "cta",
+              "escena_tipo": "cta",
+              "instruccion_kontext": "Keep the product in [IMAGE 1] exactly as shown, without any modifications. The Oleín 845ml bottle stands upright in the left third of the frame on a weathered oak table with visible natural grain, warm amber patina, and subtle knife marks — surface shows authentic use. The bottle label is fully legible, golden crown band prominent and catching direct light. In the right two-thirds, a clay plate holds three golden tacos dorados — crispy fried corn tortillas filled with potato, folded and deeply golden-brown, topped with shredded cabbage, a crema drizzle with one small drip trailing onto the plate rim, and a green tomatillo salsa in a small molcajete beside the plate. A woman's hand (abuela-age, no nail polish, gold band ring) rests palm-down on the table between bottle and plate, relaxed and natural. ATMOSPHERIC DETAIL: a faint wisp of residual steam rises from the taco filling at the open end where potato texture is visible, catching the window light as a soft luminous thread. CAMERA: shot on Canon EOS R5, 85mm f/2.0, three-quarter angle from above at 35 degrees. LIGHT: single lateral kitchen window on the left, noon warm daylight entering at 30 degrees — a warm golden band falls across both the bottle and the taco plate, the crown band relief catches direct light with a bright specular highlight, soft bounce from a talavera tile wall in cobalt and cream on the right fills shadows with cool-warm contrast. BACKGROUND: out-of-focus talavera tile wall in cobalt blue and cream with hand-painted floral motifs, soft warm shadow cast by window frame visible on upper right tiles, no modern elements. IMPERFECTIONS: small crema drip on table surface near plate edge, one taco end open showing potato and herb filling texture, faint ring mark on wood from a previous glass. STYLE: documentary editorial food photography, Bon Appétit product-with-food context — natural, lived-in, not staged, not commercial. AVOID: bottle label obscured, tacos looking pale or underfried, forced symmetry, white or neutral ecommerce background, dark studio background, modern minimalist kitchen elements, visible softboxes or lighting rigs. Vertical portrait 4:5, leave top 250px and bottom 250px clear.",
+              "copy_overlay": "ETIQUETA A QUIEN FRÍE EN CASA"
+            }
+          ],
+          "copy": {
+            "hook": "Dorado parejo, sin manchas, sin grasa encima. Eso pasa cuando el aceite trabaja bien.",
+            "cuerpo": "El color de la fritura lo decide el aceite antes de que metas la comida.\nOleín llega a temperatura y la mantiene — sin bajarla cuando cae el ingrediente frío.\nPor eso el miércoles de tacos dorados queda igual que el domingo de carnitas.",
+            "cta": "Etiqueta a la que siempre fríe en tu grupo. Que sepa por qué le quedan así.",
+            "hashtags": [
+              "#aceiteoleín",
+              "#sabormexicano",
+              "#recetastradicionales",
+              "#comidamexicana",
+              "#freídoprofundo",
               "#oleín"
             ]
           }
         },
         {
-          "nombre": "PlatoTerminado",
-          "tipo": "carrusel",
-          "formato": "4:5",
-          "descripcion": "Resultados visuales que detienen el scroll",
-          "sistema_visual": {
-            "paleta_luz": "natural cálida",
-            "superficie": "talavera tile",
-            "elemento_continuidad": "oleo dorado",
-            "tono_general": "cálido y familiar"
-          },
-          "slides": [
-            {
-              "rol": "hook",
-              "instruccion_kontext": "Keep the product in [IMAGE 1] exactly as shown, without any modifications. Hero shot del resultado final en plato de barro u ollas tradicionales, vapor visible, salsa y acompañamientos reales al lado. Shot on 50mm f/1.8, soft natural light, warm golden bokeh from familia kitchen. Vertical portrait 4:5, leave top 250px and bottom 250px clear.",
-              "copy_overlay": "**Dorado**"
-            },
-            {
-              "rol": "resultado",
-              "instruccion_kontext": "Keep the product in [IMAGE 1] exactly as shown, without any modifications. Use 85mm f/1.4 lens to capture natural warm daylight from a south-facing kitchen window at noon, with soft golden-hour glow bouncing off a cobalt blue talavera tile backsplash. Frame against a weathered mahogany table showing natural grain and warm patina aged by decades of family use. Include subtle surface reflections from a single oil droplet glistening on the dispensing tap, with a faint heatwave distortion rising from the ceramic stove below. Avoid symmetry — let the product diagonally intersect the frame toward a sizzling cast-iron skillet (already positioned but empty, awaiting oil addition). Vertical portrait 4:5, leave top 250px and bottom 250px clear.",
-              "copy_overlay": "**Delicioso**"
-            }
-          ],
-          "copy": {
-            "hook": "Crujiente sin esfuerzo",
-            "cuerpo": "No importa lo que frías: acepta tacos, empanadas o fritangas.\nAguenta sin quemarse, sin perder el sabor.",
-            "cta": "Prueba con tu próxima receta",
-            "hashtags": [
-              "#aceiteoleín",
-              "#comidamexicana",
-              "#recetasmexicanas",
-              "#comidafrita",
-              "#oleín",
-              "#sabormexicano"
-            ]
-          }
-        },
-        {
-          "nombre": "ReelFreír",
+          "nombre": "reel-vertido-dorado",
           "tipo": "reel",
           "formato": "9:16",
-          "descripcion": "Movimiento cinematográfico de 4-5s",
+          "descripcion": "Reel de un solo slide: mano inclinando botella Oleín sobre sartén vacía, aceite dorado cayendo en hilo continuo, luz de ventana lateral creando destello ámbar cinematográfico",
           "sistema_visual": {
-            "paleta_luz": "natural cálida",
-            "superficie": "rustic weathered wood",
-            "elemento_continuidad": "oleo dorado",
-            "tono_general": "cálido y familiar"
+            "paleta_luz": "single lateral kitchen window noon light, strong amber backlight through transparent bottle, golden-warm bounce off cream wall",
+            "superficie": "weathered oak table with visible grain, cold cast iron skillet surface",
+            "elemento_continuidad": "Oleín golden amber oil stream falling from bottle mouth — the money shot of the pour",
+            "tono_general": "documentary slow-motion food editorial, Bon Appétit reel aesthetic, authentic Mexican kitchen moment"
           },
           "slides": [
             {
               "rol": "hook",
-              "instruccion_kontext": "Keep the product in [IMAGE 1] exactly as shown, without any modifications. La mano abre el grifo dosificador y el aceite dorado fluye hacia la sartén vacía, con vapor y pequeño splatter de aceite visible. Shot on 85mm f/1.4, soft north window light lateral-left, talavera tile wall in cobalt blue and terracotta behind, warm golden bokeh from familia kitchen. Vertical portrait 9:16, leave top 250px and bottom 250px clear.",
-              "copy_overlay": "**Dorado**",
-              "prompt_animacion": "Movimiento de la mano abriendo el grifo dosificador, con aceite dorado fluyendo hacia la sartén vacía, y luego la sartén se mueve hacia la estufa con un efecto de desenfoque cinematográfico."
+              "escena_tipo": "accion",
+              "instruccion_kontext": "Keep the product in [IMAGE 1] exactly as shown, without any modifications — transparent PET bottle 845ml, golden crown band, black label fully visible, black matte cap. A woman's hand (natural skin, silver wedding band, no nail polish, slight age lines on knuckles) grips the bottle at the waist and tilts it gently at 50 degrees over a cold empty cast iron skillet resting on a weathered oak table with visible natural grain and warm amber patina. A continuous unbroken stream of golden amber oil falls 12cm from bottle mouth to the dry skillet center — the oil stream catches noon window light from the left, showing a translucent amber core with fine micro-droplets suspended where oil pools in the cold pan. The transparent bottle body glows warmly with the amber oil inside, the golden crown band catching direct lateral light as a bright gold accent. CAMERA: shot on Canon EOS R5, 85mm f/1.4, low angle 10 degrees above table surface, positioned at 3 o'clock relative to pan. LIGHT: single kitchen window at left, noon natural warm daylight slanting 35 degrees across the table — oil stream backlit creating translucent amber glow with bright core, soft warm bounce from a cream-painted wall filling right-side shadows gently. BACKGROUND (out of focus): blurred talavera tile wall in cobalt blue and warm cream tones, barely visible dried herb bundle hanging on the wall, a wooden spoon resting on the tile ledge edge. ATMOSPHERIC DETAIL: small oil droplet clinging to the cast iron pan rim at 2 o'clock position, natural skin crease visible at base of thumb holding bottle, faint oil residue ring on the oak table surface from previous use — implied motion in the falling oil stream. STYLE: documentary editorial food photography, Bon Appétit hands-in-action pour, Diana Kennedy kitchen authenticity — not commercial, not staged. AVOID: hot or sizzling pan, steam, any food in pan, six fingers, disconnected oil stream, oil stream not originating from bottle mouth, violent oil splashing, symmetrical composition, bottle floating, any studio lighting rig or softbox visible, white or neutral ecommerce backgrounds, modern minimalist IKEA-style kitchen, dark studio backgrounds, subject looking directly at camera smiling forcedly. Vertical portrait 4:5, leave top 250px and bottom 250px clear.",
+              "copy_overlay": "EL SECRETO ES EL ACEITE"
             }
           ],
           "copy": {
-            "hook": "Freír sin humo, sin arrepentimientos",
-            "cuerpo": "La fritura que no te pide disculpas.\nAgua y aceite no se mezclan. Oleín no arruina la fritura.",
-            "cta": "Etiqueta a quien necesita un aceite que aguante",
+            "hook": "Ese sonido cuando cae al aceite caliente — ahí ya sabes que va a quedar.",
+            "cuerpo": "",
+            "cta": "Oleín. No quema. No humea. Solo fríe bien.",
             "hashtags": [
-              "#aceiteoleín",
-              "#freídoprofundo",
               "#oleín",
+              "#aceiteoleín",
               "#comidafrita",
+              "#freídoprofundo",
               "#comidamexicana",
-              "#aceite"
-            ],
-            "prompt_animacion": "Cámara lenta: aceite en una sartén, burbujas suaves, alimento dorado. Movimiento de zoom suave desde la sartén a la comida."
-          }
+              "#sabormexicano"
+            ]
+          },
+          "prompt_animacion": "Plano cenital macro: botella PET Oleín 845ml se inclina lentamente sobre sartén de hierro fundido. El aceite cae en hilo continuo y brillante — la luz lateral lo hace dorado translúcido. Al tocar el aceite caliente, aparece un círculo de burbujas pequeñas y uniformes. Corte directo a ingrediente (taco dorado) entrando al aceite: chisporroteo inmediato, vapor ascendente suave. Movimiento de cámara: rack focus del vertido al plato final ya dorado. Duración total: 4 segundos. Paleta: tonos ámbar, negro mate, luz cálida lateral."
         },
         {
-          "nombre": "PostUnico",
+          "nombre": "post-unico-accion-narrativa",
           "tipo": "post_unico",
           "formato": "4:5",
-          "descripcion": "Acción narrativa de uso real del producto",
+          "descripcion": "Post único: acción narrativa de uso real — manos de abuela vertiendo Oleín en sartén vacía antes de encender el fuego, con tipografía expresiva superpuesta",
           "sistema_visual": {
-            "paleta_luz": "natural cálida",
-            "superficie": "talavera tile",
-            "elemento_continuidad": "oleo dorado",
-            "tono_general": "cálido y familiar"
+            "paleta_luz": "noon lateral window light warm gold, soft cream wall bounce, high contrast amber oil against dark cast iron",
+            "superficie": "worn oak table with deep grain marks and natural patina",
+            "elemento_continuidad": "Oleín bottle tilted at pour moment — golden oil stream visible as the hero graphic element",
+            "tono_general": "expressive typography over documentary food photography, bold cultural statement, Saveur Magazine editorial meets Mexican graphic design"
           },
           "slides": [
             {
-              "rol": "narrativa",
-              "instruccion_kontext": "Keep the product in [IMAGE 1] exactly as shown, without any modifications. La mano abre el grifo dosificador y el aceite dorado fluye hacia la sartén vacía, con vapor y pequeño splatter de aceite visible. Shot on 85mm f/1.4, soft north window light lateral-left, talavera tile wall in cobalt blue and terracotta behind, warm golden bokeh from familia kitchen. Vertical portrait 4:5, leave top 250px and bottom 250px clear.",
-              "copy_overlay": "**Dorado**",
-              "canva_design": {
-                "estilo": "expressive-typography",
-                "instrucciones": "headline grande bold + sub pequeño + badges.",
-                "layout": [
-                  {
-                    "zona": "superior",
-                    "texto": "Freír con perfección"
-                  },
-                  {
-                    "zona": "centro",
-                    "lineas": [
-                      {
-                        "texto": "VERBO",
-                        "tamaño": "display",
-                        "peso": "black"
-                      }
-                    ]
-                  },
-                  {
-                    "zona": "badge_circular",
-                    "texto": "230°C"
-                  }
-                ],
-                "tipografia": {
-                  "headline": "Anton o Impact"
-                },
-                "colores": {
-                  "primario": "#FFC107",
-                  "acento": "#8BC34A",
-                  "texto": "#FFFFFF"
-                }
-              }
+              "rol": "hook",
+              "escena_tipo": "accion",
+              "instruccion_kontext": "Keep the product in [IMAGE 1] exactly as shown, without any modifications — Oleín 845ml transparent PET bottle, golden crown band in relief, black rectangular label with gold frame fully visible, black matte screw cap. Do not alter label, crown band, or bottle shape. An abuela-age woman's hands (both hands visible, natural aged skin with pronounced knuckle lines, no nail polish, worn gold wedding band on left ring finger) grip the Oleín bottle firmly but gently — left hand cradling the bottle base, right hand resting near the crown band waist — tilting it at 40 degrees forward. A thin continuous unbroken stream of golden amber oil pours from the bottle mouth into a cold, empty, well-seasoned cast iron skillet resting on a rustic weathered oak table with visible natural wood grain, warm patina, and a diagonal crack running through the foreground. The skillet is cold, dry, completely empty — no food, no heat, no steam. The oil stream is approximately 10cm long, fluid and unbroken, amber-golden in tone, catching lateral window light with a luminous glowing core. The bottle label faces the camera, fully readable. CAMERA: shot on Canon EOS R5, 85mm f/2.0 lens, three-quarter angle from above-right at 30 degrees elevation, depth of field keeping the oil stream mid-fall and the bottle label in simultaneous sharp focus. LIGHT: single natural warm daylight from a lateral kitchen window at left, noon sun slanting at 30 degrees across the oak table surface — the oil stream catches full backlight glowing amber with a luminous core, the crown band relief catches direct light as a bright gold accent, abuela hands are lit warmly and naturally from the window side with soft fill bounce from a warm cream painted wall. ATMOSPHERE: a thin continuous amber oil stream in mid-fall creates the primary movement detail, with one small oil droplet resting on the oak table surface to the right of the skillet, and one faint age spot visible on a knuckle of the right hand, reinforcing documentary authenticity. BACKGROUND: soft out-of-focus warm cream painted wall with a faint cobalt blue talavera tile edge visible at the left margin, and a soft diagonal shadow of the window frame falling naturally across the wall. STYLE: documentary editorial food photography in the spirit of Saveur Magazine abuela-hands-in-action — not commercial, not staged, not symmetrical. AVOID: sizzling pan, steam rising from pan, food in pan, six fingers, disconnected or broken oil stream, oil stream not originating from bottle mouth, young hands inconsistent with abuela character, symmetrical or clinical composition, white or neutral ecommerce backgrounds, dark studio backgrounds, modern minimalist kitchen aesthetic, visible softboxes or lighting rigs, flat generic lay without cultural context, forced smile toward camera. Vertical portrait 4:5, leave top 250px and bottom 250px clear.",
+              "copy_overlay": "LAS QUE SABEN, SABEN."
             }
           ],
           "copy": {
-            "hook": "La fritura que no te pide disculpas",
-            "cuerpo": "No hay que limpiar después de freír con Oleín.\nA 230°C, el resultado es crujiente y limpio.\nAgua y aceite no se mezclan. La fritura es una ciencia.",
-            "cta": "Pide Oleín para tu próxima fritanga",
+            "hook": "No es el tiempo en el fuego. Es el aceite con el que empiezas.",
+            "cuerpo": "",
+            "cta": "Oleín 845ml. Para las que ya saben la diferencia.",
             "hashtags": [
-              "#aceiteoleín",
-              "#freídoprofundo",
-              "#comidafrita",
               "#oleín",
+              "#aceiteoleín",
+              "#recetasmexicanas",
               "#comidatradicional",
-              "#aceite"
-            ],
-            "canva_design": {
-              "layout": "Imagen de aceite en sartén con texto overlay tipo 'tipografía serifa limpia'",
-              "color_scheme": "Fondo blanco, texto negro, destaque en rojo"
-            }
+              "#freídoprofundo",
+              "#comidafrita"
+            ]
+          },
+          "canva_design": {
+            "layout": "fondo_oscuro_textura",
+            "fondo": "Negro profundo con textura sutil de hierro fundido o comal — sin brillos artificiales",
+            "composicion": "Regla de tercios: botella PET Oleín 845ml posicionada en tercio derecho, ligeramente inclinada hacia el texto. Producto ocupa 40% del frame.",
+            "tipografia_hook": {
+              "texto": "No es el tiempo en el fuego.\nEs el aceite con el que empiezas.",
+              "fuente": "Sans-serif bold condensada (ej. Bebas Neue o equivalente de marca)",
+              "tamaño": "Grande — línea 1 dominante, línea 2 ligeramente menor",
+              "color": "Blanco puro",
+              "alineacion": "Izquierda, tercio izquierdo del frame",
+              "interlineado": "Ajustado — bloque compacto"
+            },
+            "tipografia_cta": {
+              "texto": "Oleín 845ml. Para las que ya saben la diferencia.",
+              "fuente": "Misma familia, peso regular o light",
+              "tamaño": "Pequeño — línea de cierre discreta",
+              "color": "Dorado cálido #C8922A o blanco al 70%",
+              "posicion": "Esquina inferior izquierda, margen de seguridad"
+            },
+            "acento_visual": "Splash de aceite dorado translúcido detrás o junto a la botella — generado en estudio, no stock genérico",
+            "logo": "Esquina superior izquierda, tamaño mínimo funcional"
           }
         }
       ]

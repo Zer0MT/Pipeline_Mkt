@@ -152,7 +152,7 @@
   "modelos_recomendados": {
     "imagen_producto_consistente": "fal-ai/flux-pro/kontext",
     "imagen_escena_creativa": "fal-ai/flux-pro/v1.1-ultra",
-    "imagen_lifestyle": "fal-ai/seedream-4",
+    "imagen_lifestyle": "fal-ai/bytedance/seedream/v4/edit",
     "video_producto": "fal-ai/kling-video/v2.5/pro/image-to-video",
     "upscaling": "fal-ai/clarity-upscaler"
   },

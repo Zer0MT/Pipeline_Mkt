@@ -19,9 +19,10 @@ imagen:
     soporta_multiples_referencias: true
     coste_aprox_usd: 0.06
   seedream:
-    endpoint: "fal-ai/seedream-4"
+    endpoint: "fal-ai/bytedance/seedream/v4/edit"
     soporta_imagen_referencia: true
-    coste_aprox_usd: 0.03
+    coste_aprox_usd: 0.04
+    descripcion: "Mejor anatomía para personas/manos — usa image_urls (lista) en vez de image_url"
   flux-dev:
     endpoint: "fal-ai/flux/dev"
     soporta_imagen_referencia: false

@@ -10,7 +10,7 @@ Un entorno personal para generar imágenes, vídeos y posts de Instagram complet
 
 El sistema conoce la identidad visual de tu marca (colores, iluminación, estilo, productos) y la aplica automáticamente. El flujo principal genera campañas de Instagram completas: imágenes con fal.ai + copy + instrucciones para montar el diseño en Canva.
 
-El generador usa dos llamadas a Groq por campaña: una creativa para las escenas (temp=0.85) y una conservadora para el copy (temp=0.55). Cada instrucción kontext se valida automáticamente antes de enviarse a fal.ai — si es genérica, se regenera sin intervención manual.
+El generador usa Claude API como motor primario (dos llamadas: escenas temp=0.85 + copy temp=0.55), con Groq como fallback si Claude no tiene créditos. Cada instrucción kontext se valida automáticamente antes de enviarse a fal.ai — si es genérica o usa vocabulario IA, se regenera sin intervención manual.
 
 ---
 
@@ -20,7 +20,7 @@ El generador usa dos llamadas a Groq por campaña: una creativa para las escenas
 brand-kit.json + referencias/producto/
     │
     ▼
-crear_post.py  →  Groq genera 4 campañas (o usa YAML si no hay key)
+crear_post.py  →  Claude genera 4 campañas (Groq fallback / YAML si no hay key)
     │
     ▼
 Menú interactivo  →  Eliges campaña
@@ -62,28 +62,28 @@ Obtén tu key de fal.ai en: **fal.ai** → Settings → API Keys
 
 ```powershell
 # Muestra menú de campañas y genera la que elijas
-python scripts/crear_post.py --marca aceite-olein --producto bag-in-box
+python scripts/crear_post.py --marca aceite-olein --producto botella-pet-845ml
 
 # Campaña específica por número del menú
-python scripts/crear_post.py --marca aceite-olein --producto bag-in-box --campaña 1
+python scripts/crear_post.py --marca aceite-olein --producto botella-pet-845ml --campaña 1
 
 # Todas las campañas en batch
-python scripts/crear_post.py --marca aceite-olein --producto bag-in-box --todas
+python scripts/crear_post.py --marca aceite-olein --producto botella-pet-845ml --todas
 
 # Forzar regeneración de campañas (útil si editaste el brand-kit)
-python scripts/crear_post.py --marca aceite-olein --producto bag-in-box --refresh
+python scripts/crear_post.py --marca aceite-olein --producto botella-pet-845ml --refresh
 
 # Solo imágenes, sin instrucciones de Canva
-python scripts/crear_post.py --marca aceite-olein --producto bag-in-box --sin-canva
+python scripts/crear_post.py --marca aceite-olein --producto botella-pet-845ml --sin-canva
 
 # Varias variaciones por slide (compara 3 opciones antes de elegir)
-python scripts/crear_post.py --marca aceite-olein --producto bag-in-box --variaciones 3
+python scripts/crear_post.py --marca aceite-olein --producto botella-pet-845ml --variaciones 3
 
 # Preview de escenas antes de gastar créditos (muestra instrucciones kontext sin llamar a fal.ai)
-python scripts/crear_post.py --marca aceite-olein --producto bag-in-box --preview
+python scripts/crear_post.py --marca aceite-olein --producto botella-pet-845ml --preview
 
 # Upscaling automático 2× de todas las imágenes generadas
-python scripts/crear_post.py --marca aceite-olein --producto bag-in-box --upscale
+python scripts/crear_post.py --marca aceite-olein --producto botella-pet-845ml --upscale
 ```
 
 **Formatos disponibles:**
@@ -96,7 +96,7 @@ python scripts/crear_post.py --marca aceite-olein --producto bag-in-box --upscal
 | `--formato story` | 9:16 | 1080×1920 | Stories |
 | `--formato cuadrado` | 1:1 | 1080×1080 | Feed cuadrado |
 
-**Campañas disponibles para aceite-olein / bag-in-box:**
+**Campañas disponibles para aceite-olein / botella-pet-845ml:**
 
 | Campaña | Tipo | Descripción |
 |---|---|---|
@@ -104,9 +104,9 @@ python scripts/crear_post.py --marca aceite-olein --producto bag-in-box --upscal
 | `vertido-perfecto` | Reel 1 slide | Macro del vertido elegante + vídeo Kling |
 | `ciencia-del-freido` | Carrusel 4 slides | Educativo sobre temperatura 230°C |
 | `oleín-post-unico` | Post único | Hero shot editorial premium |
-| `accion-en-cocina` | Post único | **Escena narrativa** (mano vertiendo aceite en sartén caliente) con tipografía expresiva jerárquica en paleta Oleín |
+| `accion-en-cocina` | Post único | **Escena narrativa** (mano inclinando botella PET en sartén) con tipografía expresiva jerárquica en paleta Oleín |
 
-> Las campañas 1–4 se generan con Groq y cambian en cada `--refresh`. La campaña `frie-mejor-leon` siempre está disponible desde el YAML.
+> Las campañas 1–4 se generan con Claude API (Groq fallback) y cambian en cada `--refresh`. Las plantillas del YAML siempre están disponibles como fallback.
 
 ---
 
@@ -154,7 +154,7 @@ El skill lee el `canva-data-<campaña>.json`, sube los assets a Canva MCP y arma
 
 ```powershell
 # Imagen simple desde plantilla
-python scripts/generar_imagen.py --marca aceite-olein --producto bag-in-box --plantilla producto-hero
+python scripts/generar_imagen.py --marca aceite-olein --producto botella-pet-845ml --plantilla producto-hero
 
 # Con foto del producto (kontext — mantiene el envase exacto)
 python scripts/generar_imagen.py `
@@ -172,7 +172,7 @@ python scripts/generar_imagen.py `
   --imagen-logo marcas/aceite-olein/referencias/logo/logo.png
 
 # Varias variaciones
-python scripts/generar_imagen.py --marca aceite-olein --producto bag-in-box --plantilla producto-hero --variaciones 3
+python scripts/generar_imagen.py --marca aceite-olein --producto botella-pet-845ml --plantilla producto-hero --variaciones 3
 ```
 
 **Plantillas disponibles para aceite-olein:**
@@ -287,7 +287,7 @@ marcas/aceite-olein/referencias/instagram/
 
 ```powershell
 # Regenerar campañas: Groq recibe automáticamente el perfil de estilo de las referencias
-python scripts/crear_post.py --marca aceite-olein --producto bag-in-box --refresh
+python scripts/crear_post.py --marca aceite-olein --producto botella-pet-845ml --refresh
 ```
 
 El analizador extrae tipo de escena (cocina, exterior, estudio), iluminación (natural, cálida, dramática) y ángulo (overhead, primer plano, 45°) de cada imagen. La síntesis de estilo se guarda en `brand-kit.json` bajo `referencias_instagram.escenas_exitosas`.
@@ -552,19 +552,19 @@ No tienes que hacer nada — el sistema reintenta automáticamente con un prompt
 
 ```powershell
 # Campaña completa de Instagram (menú interactivo)
-python scripts/crear_post.py --marca aceite-olein --producto bag-in-box
+python scripts/crear_post.py --marca aceite-olein --producto botella-pet-845ml
 
 # Preview de escenas antes de gastar créditos
-python scripts/crear_post.py --marca aceite-olein --producto bag-in-box --preview
+python scripts/crear_post.py --marca aceite-olein --producto botella-pet-845ml --preview
 
 # Campaña con upscaling automático 2×
-python scripts/crear_post.py --marca aceite-olein --producto bag-in-box --upscale
+python scripts/crear_post.py --marca aceite-olein --producto botella-pet-845ml --upscale
 
 # Regenerar campañas desde Groq (nuevo brief o tras editar brand-kit)
-python scripts/crear_post.py --marca aceite-olein --producto bag-in-box --refresh
+python scripts/crear_post.py --marca aceite-olein --producto botella-pet-845ml --refresh
 
 # Imagen suelta con referencia de producto
-python scripts/generar_imagen.py --marca aceite-olein --producto bag-in-box --plantilla kontext-producto-fondo-comida --imagen-producto marcas/aceite-olein/referencias/producto/Oleofinos_Render_Olein_1.png
+python scripts/generar_imagen.py --marca aceite-olein --producto botella-pet-845ml --plantilla kontext-producto-fondo-comida --imagen-producto marcas/aceite-olein/referencias/producto/Oleofinos_Render_Olein_1.png
 
 # Upscaling manual de una imagen
 python scripts/upscale.py marcas/aceite-olein/outputs/imagen.png

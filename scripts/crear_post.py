@@ -43,28 +43,30 @@ FORMATO_RATIO: dict[str, str] = {
     "cuadrado": "1:1",
 }
 
-# Mejora 6: num_inference_steps diferenciado por rol de slide
+# num_inference_steps diferenciado por rol de slide
 STEPS_POR_ROL: dict[str, int] = {
-    "hook": 35,
-    "hero": 35,
-    "contexto": 28,
-    "detalle": 28,
+    "hook": 40,
+    "hero": 40,
+    "contexto": 32,
+    "detalle": 32,
     "beneficio": 28,
     "cta": 25,
     "cierre": 25,
 }
 
-# Sprint 3 M5: flux-kontext-max para slides críticos de mayor adherencia al prompt
+# flux-kontext-max para slides críticos de mayor adherencia al prompt
 ENDPOINT_POR_ROL: dict[str, str] = {
     "hook": "flux-kontext-max",
     "hero": "flux-kontext-max",
 }
 
-# Sprint 3 M6: seedream para escenas con personas/lifestyle familiar
+# seedream para escenas con personas/manos/lifestyle — mejor anatomía
 ENDPOINT_POR_ESCENA_TIPO: dict[str, str] = {
     "personas": "seedream",
     "lifestyle": "seedream",
     "familia": "seedream",
+    "manos": "seedream",
+    "accion": "seedream",
 }
 
 
@@ -296,11 +298,18 @@ def _generar_imagenes_campaña(
                 "image_size": tamaño,
                 "num_images": variaciones,
             }
-            # Sprint 3: routing de endpoint por escena_tipo y rol del slide
+            # Routing de endpoint por escena_tipo y rol del slide
             rol = slide.get("rol", "")
             escena_tipo = slide.get("escena_tipo", "")
             if escena_tipo in ENDPOINT_POR_ESCENA_TIPO:
+                # seedream v4/edit: usa image_urls (lista) y no acepta num_inference_steps/guidance_scale
                 endpoint = endpoint_seedream
+                argumentos = {
+                    "prompt": instruccion,
+                    "image_urls": [url_producto],
+                    "image_size": tamaño,
+                    "num_images": variaciones,
+                }
                 console.print(f"[dim magenta][seedream — escena {escena_tipo}][/dim magenta]")
             elif rol in ENDPOINT_POR_ROL:
                 endpoint = endpoint_kontext_max

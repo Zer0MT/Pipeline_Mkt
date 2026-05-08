@@ -1,6 +1,35 @@
 # Biblioteca base de campañas por tipo de producto
-# Usada como fallback cuando Groq no está disponible.
+# Usada como fallback cuando Claude/Groq no están disponibles.
 # {{desc_visual}} se reemplaza con producto.descripcion_visual en tiempo de ejecución.
+
+# Negativos específicos por tipo de escena — se incluyen en la sección AVOID de instrucciones kontext
+negativos_por_escena:
+  comida_frita:
+    - "plastic-looking food texture"
+    - "perfectly uniform golden color on all food pieces"
+    - "floating food not on surface"
+    - "impossibly clean plate"
+    - "food glowing with unnatural light"
+  producto_solo:
+    - "label text incorrect or blurred"
+    - "bottle shape distorted"
+    - "floating bottle without surface"
+    - "symmetrical centered composition"
+    - "studio white background"
+  manos_accion:
+    - "deformed fingers"
+    - "six fingers"
+    - "bent wrist at unnatural angle"
+    - "disconnected oil stream"
+    - "hand detached from forearm"
+    - "oil stream not originating from bottle mouth"
+  cocina_familiar:
+    - "IKEA-style modern white kitchen"
+    - "all-white kitchen"
+    - "unused pristine surfaces"
+    - "studio setup visible"
+    - "cold northern light"
+    - "plastic or artificial-looking food"
 
 campañas_base:
 

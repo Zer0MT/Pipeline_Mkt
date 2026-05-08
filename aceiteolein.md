@@ -46,19 +46,23 @@ Estas plantillas usan `flux-kontext` en modo edición: **mantienen el producto e
 | `kontext-producto-escena-profesional` | Producto real en cocina industrial | `--imagen-producto` |
 
 ## Producto principal
-- **ID:** `bag-in-box`
-- **Formato:** Envase Bag-in-Box negro mate con placa y logo dorado, grifo plateado
+- **ID:** `botella-pet-845ml`
+- **Línea:** Bag in Box (nombre de línea impreso en etiqueta — el envase real es botella PET)
+- **Formato:** Botella PET transparente 845ml, silueta escultórica, banda dorada en relieve, tapa rosca negra, aceite ámbar visible
 
 ## Uso rápido
 ```powershell
 # Generativas (sin foto de referencia)
-python scripts/generar_imagen.py --marca aceite-olein --producto bag-in-box --plantilla producto-hero
-python scripts/generar_imagen.py --marca aceite-olein --producto bag-in-box --plantilla macro-aceite-vertiendose
-python scripts/generar_imagen.py --marca aceite-olein --producto bag-in-box --plantilla escena-fritura
+python scripts/generar_imagen.py --marca aceite-olein --producto botella-pet-845ml --plantilla producto-hero
+python scripts/generar_imagen.py --marca aceite-olein --producto botella-pet-845ml --plantilla macro-aceite-vertiendose
+python scripts/generar_imagen.py --marca aceite-olein --producto botella-pet-845ml --plantilla escena-fritura
 
 # Edición kontext con foto del producto (mantiene el envase real)
-python scripts/generar_imagen.py --marca aceite-olein --producto bag-in-box --plantilla kontext-producto-fondo-comida --imagen-producto marcas/aceite-olein/referencias/producto-frontal.jpg
+python scripts/generar_imagen.py --marca aceite-olein --producto botella-pet-845ml --plantilla kontext-producto-fondo-comida --imagen-producto marcas/aceite-olein/referencias/producto-frontal.jpg
+
+# Edición kontext — mano vertiendo aceite (nueva plantilla de acción)
+python scripts/generar_imagen.py --marca aceite-olein --producto botella-pet-845ml --plantilla kontext-botella-vertiendo-accion --imagen-producto marcas/aceite-olein/referencias/producto-frontal.jpg
 
 # Edición kontext con foto del producto + logo (usa flux-kontext-multi automáticamente)
-python scripts/generar_imagen.py --marca aceite-olein --producto bag-in-box --plantilla kontext-producto-fondo-comida --imagen-producto marcas/aceite-olein/referencias/producto-frontal.jpg --imagen-logo marcas/aceite-olein/referencias/logo/logo-principal.png
+python scripts/generar_imagen.py --marca aceite-olein --producto botella-pet-845ml --plantilla kontext-producto-fondo-comida --imagen-producto marcas/aceite-olein/referencias/producto-frontal.jpg --imagen-logo marcas/aceite-olein/referencias/logo/logo-principal.png
 ```

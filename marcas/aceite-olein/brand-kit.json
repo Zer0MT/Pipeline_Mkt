@@ -83,60 +83,41 @@
   "paleta_colores": {
     "primarios": [
       {
-        "nombre": "Terracota Oleín",
-        "hex": "#C4663D",
-        "rgb": "196, 102, 61",
-        "cmyk": "0, 48, 69, 23",
-        "uso": "Color de marca — fondos cálidos, marcos y elementos de identidad"
+        "nombre": "Negro Profundo",
+        "hex": "#0A0A0A",
+        "uso": "Base premium — fondo dominante, etiqueta del producto real"
       },
       {
-        "nombre": "Maíz Dorado",
-        "hex": "#E8B84B",
-        "rgb": "232, 184, 75",
-        "cmyk": "0, 21, 68, 9",
-        "uso": "Aceite en acción, alimentos dorados, elementos de calidez y freído perfecto"
+        "nombre": "Dorado Oleín",
+        "hex": "#C9A861",
+        "uso": "Logo, marcos, elementos de identidad premium"
       }
     ],
     "secundarios": [
       {
-        "nombre": "Crema Tradicional",
-        "hex": "#F5E6C8",
-        "rgb": "245, 230, 200",
-        "cmyk": "0, 6, 18, 4",
-        "uso": "Fondos cálidos neutros, superficies de mesa, tipografía sobre terracota"
+        "nombre": "Ámbar Freído",
+        "hex": "#E5A02A",
+        "uso": "Aceite en acción, alimentos dorados, calor del freído"
       },
       {
-        "nombre": "Verde Nopal",
-        "hex": "#5B7B4E",
-        "rgb": "91, 123, 78",
-        "cmyk": "26, 0, 37, 52",
-        "uso": "Hierbas frescas, contraste natural, elementos de frescura culinaria"
+        "nombre": "Blanco Contraste",
+        "hex": "#FFFFFF",
+        "uso": "Tipografía sobre fondos negros"
       }
     ],
     "acentos": [
       {
-        "nombre": "Ámbar Freído",
-        "hex": "#E5A02A",
-        "rgb": "229, 160, 42",
-        "cmyk": "10, 40, 90, 0",
-        "uso": "Chispas de freído, aceite caliente, momentos de cocción en acción"
+        "nombre": "Oro Oscuro",
+        "hex": "#B8860B",
+        "uso": "Degradados metálicos, detalles premium"
       },
       {
-        "nombre": "Barro Rojo",
-        "hex": "#A63228",
-        "rgb": "166, 50, 40",
-        "cmyk": "0, 70, 76, 35",
-        "uso": "CTAs urgentes, datos clave de rendimiento y precios"
-      },
-      {
-        "nombre": "Blanco Talavera",
-        "hex": "#FAFAF5",
-        "rgb": "250, 250, 245",
-        "cmyk": "0, 0, 2, 2",
-        "uso": "Tipografía limpia, texto sobre fondos oscuros terracota"
+        "nombre": "Rojo Brasa",
+        "hex": "#8B0000",
+        "uso": "SOLO promociones urgentes y datos de temperatura extrema"
       }
     ],
-    "descripcion_uso": "Terracota dominante como base cálida de identidad. Maíz Dorado para producto en acción y alimentos. Crema para fondos neutros y legibilidad. Verde Nopal para frescura natural. Barro Rojo solo para urgencia y CTAs."
+    "descripcion_uso": "Negro Profundo como base premium dominante. Dorado Oleín para logo e identidad. Ámbar Freído para aceite y alimentos en acción. Blanco Contraste para tipografía. Rojo Brasa solo para urgencia y CTAs de temperatura."
   },
   "iluminacion_preferida": {
     "tipo_principal": "luz natural cálida de mediodía entrando por ventana lateral de cocina, con rebote suave en pared de azulejo o pintura blanca cálida",
@@ -178,26 +159,26 @@
   ],
   "productos": [
     {
-      "id": "bag-in-box",
-      "nombre": "Aceite Oleín Bag in Box",
+      "id": "botella-pet-845ml",
+      "nombre": "Aceite Oleín Botella PET 845ml",
+      "linea": "Bag in Box",
       "categoria": "aceite vegetal freído",
-      "formato": "envase Bag-in-Box con grifo dosificador",
+      "formato": "botella PET transparente 845ml con tapa rosca negra",
       "tipo_producto": "aceite-liquido-freido",
-      "accion_tipica": "verter desde grifo dosificador hacia sartén o freidora",
+      "accion_tipica": "inclinar botella para verter aceite hacia sartén o freidora",
       "usos_tipicos": [
         "freír profundo",
         "saltear",
         "aderezar en frío"
       ],
-      "descripcion_visual": "Envase Bag-in-Box negro mate con placa tipo insignia de marco dorado, logo Oleín en script dorado elegante, texto 'Bag in Box' en sans-serif blanco bold, grifo dosificador plateado",
-      "rutas_referencia": [],
+      "descripcion_visual": "Botella PET transparente de 845ml con silueta escultórica distintiva: cuerpo inferior amplio y redondeado, cintura central pronunciada con banda texturizada dorada en relieve tipo corona, cuerpo superior más estrecho que afina hacia el cuello, tapa rosca negra mate. Aceite dorado-ámbar brillante visible a través del plástico transparente. Etiqueta central negra con borde marco dorado clásico: logo 'Oleín' en script dorado elegante con ®, texto blanco 'Aceite de Oleína de Palma con Aceite Vegetal Comestible', iconografía técnica de temperatura en blanco y dorado, contenido neto 845 ml.",
+      "descripcion_visual_en": "Transparent PET bottle 845ml of golden amber cooking oil. Sculptural shape: wide rounded bottom body, pronounced central waist with golden textured crown band in relief, narrower upper body tapering to neck, black matte screw cap. Black rectangular label centered on bottle body with thin gold classic frame border: 'Oleín' in elegant italic gold script with ® registration mark, 'Bag in Box' in small sans-serif below logo, white body text 'ACEITE DE OLEÍNA DE PALMA' below, small technical temperature icons at bottom in white and gold. Golden amber oil (#E8A020) clearly visible through transparent plastic above and below the label zone.",
       "restricciones_fisicas_uso": [
         "aceite se agrega ANTES de encender el fuego o con sartén fría/tibia",
         "NUNCA verter aceite sobre comida ya friéndose o aceite ya caliente",
-        "el grifo dosificador se usa con la sartén fuera del fuego o a temperatura inicial baja",
-        "el Bag-in-Box no se pone sobre superficies calientes",
-        "escena correcta: mano abriendo grifo hacia sartén VACÍA o con comida CRUDA sin aceite",
-        "escena correcta: producto en segundo plano mientras comida crujiente se muestra en primer plano ya cocinada",
+        "la botella se inclina suavemente para controlar el flujo — no se sacude ni se aprieta con fuerza",
+        "escena correcta: mano inclinando botella hacia sartén VACÍA o con comida CRUDA sin aceite",
+        "escena correcta: producto en segundo plano mientras comida crujiente ya cocinada aparece en primer plano",
         "NUNCA: aceite hirviendo — el aceite no hierve, se sobrecalienta y humea"
       ],
       "lora_entrenado": null,
@@ -255,7 +236,7 @@
   "modelos_recomendados": {
     "imagen_producto_consistente": "fal-ai/flux-pro/kontext",
     "imagen_escena_creativa": "fal-ai/flux-pro/v1.1-ultra",
-    "imagen_lifestyle": "fal-ai/seedream-4",
+    "imagen_lifestyle": "fal-ai/bytedance/seedream/v4/edit",
     "video_producto": "fal-ai/kling-video/v2.5/pro/image-to-video",
     "upscaling": "fal-ai/clarity-upscaler"
   },
